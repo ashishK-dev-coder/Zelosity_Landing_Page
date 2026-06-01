@@ -23,11 +23,13 @@
 .fsAvatarInner {
   width: 240px; height: 240px; border-radius: 50%;
   background: linear-gradient(135deg, #1c0d08, #100815);
-  display: flex; align-items: center; justify-content: center; overflow: hidden;
+  position: relative;
+  overflow: hidden;
+  flex-shrink: 0;
 }
-.fsInitialsBig {
-  font-family: 'Cormorant Garamond', serif; font-size: 90px;
-  font-weight: 300; color: rgba(255,255,255,.15); line-height: 1;
+.fsAvatarImg {
+  object-fit: cover;
+  object-position: center top;
 }
 .fsBadge {
   position: absolute; bottom: -10px; right: -10px;
@@ -154,6 +156,8 @@
 @media (max-width: 900px) {
   .founderSpot { grid-template-columns: 1fr; padding: 3rem 1.25rem; gap: 2.5rem; text-align: center; }
   .fsAvatarWrap { justify-content: center; }
+  .fsAvatarRing { width: 260px; height: 260px; }
+  .fsAvatarInner { width: 220px; height: 220px; }
   .fsCreds { grid-template-columns: 1fr 1fr; }
   .teamGrid { grid-template-columns: repeat(2, 1fr); }
   .valuesStrip { padding: 3rem 1.25rem; }
@@ -165,4 +169,6 @@
   .teamGrid { grid-template-columns: 1fr; }
   .valuesGrid { grid-template-columns: 1fr; }
   .fsCreds { grid-template-columns: 1fr; }
+  .fsAvatarRing { width: 240px; height: 240px; }
+  .fsAvatarInner { width: 200px; height: 200px; }
 }

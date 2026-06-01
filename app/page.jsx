@@ -1,5 +1,4 @@
 import Link from 'next/link';
-import Image from 'next/image';
 import Navbar from '@/components/Navbar';
 import Footer from '@/components/Footer';
 import styles from './page.module.css';
@@ -36,13 +35,40 @@ export default function Home() {
 
         <div className={styles.heroTxt}>
           <div className={styles.hEye}>The Future of Wellness</div>
-          <h1 className={styles.heroH1}>
-            Where Yoga<br />
-            <em className="gtext">Meets Holistic</em><br />
-            <span style={{ color: 'rgba(255,255,255,.92)' }}>Healing</span>
-          </h1>
+
+          <div className={styles.heroHeadline}>
+            <h1 className={styles.heroH1}>
+              Where Yoga<br />
+              <em className="gtext">Meets Holistic</em><br />
+              <span style={{ color: 'rgba(255,255,255,.92)' }}>Healing</span>
+            </h1>
+
+            <div className={styles.heroVisual}>
+              <div className={styles.heroRing}>
+                {/* eslint-disable-next-line @next/next/no-img-element */}
+                <img
+                  src="/hero/Hero-section.png"
+                  alt="Zelosity yoga class"
+                  className={styles.heroImage}
+                  width={300}
+                  height={300}
+                  fetchPriority="high"
+                />
+                <div className={`${styles.hfCard} ${styles.hfTop}`}>
+                  <div className={styles.hfTag}><span className={styles.hfDot}/> Certified</div>
+                  <div className={styles.hfVal}>E-RYT 500 · RPYT</div>
+                </div>
+                <div className={`${styles.hfCard} ${styles.hfBot}`}>
+                  <div className={styles.hfTag}>Experience</div>
+                  <div className={styles.hfVal} style={{ fontSize: '22px', color: 'var(--orange)' }}>15+</div>
+                  <div style={{ fontSize: '12px', color: 'var(--muted)' }}>Years of Teaching</div>
+                </div>
+              </div>
+            </div>
+          </div>
+
           <p className={styles.heroSub}>
-            Ancient wisdom, modern transformation. Guided by internationally certified E-RYT500 instructor Apurva Saxena at Zelosity, Pitampura, Delhi.
+            Ancient wisdom, modern transformation — guided by internationally certified E-RYT500 instructor Apurva Saxena at Zelosity, Pitampura, Delhi.
           </p>
           <div className={styles.heroBtns}>
             <Link href="/classes" className="btn-fire">Explore Classes</Link>
@@ -52,28 +78,6 @@ export default function Home() {
             <div className={styles.hmi}><label>Instagram</label><span>@apurvaa_yoga_</span></div>
             <div className={styles.hmi}><label>Phone</label><span>+91 99531 73966</span></div>
             <div className={styles.hmi}><label>Location</label><span>Pitampura, Delhi</span></div>
-          </div>
-        </div>
-
-        <div className={styles.heroRight}>
-          <div className={styles.heroRing}>
-            <Image 
-              src="/Hero-section.png" 
-              alt="Zelosity Hero" 
-              width={300} 
-              height={300} 
-              className={styles.heroImage} 
-              priority
-            />
-            <div className={`${styles.hfCard} ${styles.hfTop}`}>
-              <div className={styles.hfTag}><span className={styles.hfDot}/> Certified</div>
-              <div className={styles.hfVal}>E-RYT 500 · RPYT</div>
-            </div>
-            <div className={`${styles.hfCard} ${styles.hfBot}`}>
-              <div className={styles.hfTag}>Experience</div>
-              <div className={styles.hfVal} style={{ fontSize: '22px', color: 'var(--orange)' }}>15+</div>
-              <div style={{ fontSize: '12px', color: 'var(--muted)' }}>Years of Teaching</div>
-            </div>
           </div>
         </div>
       </section>

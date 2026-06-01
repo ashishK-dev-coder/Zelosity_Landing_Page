@@ -1,4 +1,5 @@
 import Link from 'next/link';
+import Image from 'next/image';
 import Navbar from '@/components/Navbar';
 import Footer from '@/components/Footer';
 import PageHero from '@/components/PageHero';
@@ -46,7 +47,14 @@ export default function Team() {
         <div className={styles.fsAvatarWrap}>
           <div className={styles.fsAvatarRing}>
             <div className={styles.fsAvatarInner}>
-              <span className={styles.fsInitialsBig}>AS</span>
+              <Image
+                src="/team/Founder.jpeg"
+                alt="Apurva Saxena, Founder of Zelosity"
+                fill
+                sizes="(max-width: 480px) 200px, (max-width: 900px) 220px, 240px"
+                className={styles.fsAvatarImg}
+                priority
+              />
             </div>
             <div className={styles.fsBadge}>
               <div className={styles.fsBadgeVal}>15+</div>

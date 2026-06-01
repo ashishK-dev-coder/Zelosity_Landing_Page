@@ -2,8 +2,7 @@
 .hero {
   min-height: 95vh;
   background: linear-gradient(135deg, #111 0%, #1c0d08 45%, #100815 100%);
-  display: grid;
-  grid-template-columns: 1fr 1fr;
+  display: flex;
   align-items: center;
   position: relative;
   overflow: hidden;
@@ -24,6 +23,9 @@
 .heroTxt {
   padding: 5rem 3rem 5rem 4.5rem;
   position: relative; z-index: 2;
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
 }
 .heroTxt > * {
   animation: fadeUp .9s ease both;
@@ -33,6 +35,44 @@
 .heroTxt > *:nth-child(3) { animation-delay: .34s; }
 .heroTxt > *:nth-child(4) { animation-delay: .46s; }
 .heroTxt > *:nth-child(5) { animation-delay: .58s; }
+
+.heroHeadline {
+  position: relative;
+}
+
+@media (min-width: 901px) {
+  .heroHeadline { display: contents; }
+  .heroTxt {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 360px;
+    grid-template-rows: auto auto auto auto auto;
+    column-gap: 3rem;
+    align-items: center;
+  }
+  .hEye { grid-column: 1 / -1; grid-row: 1; }
+  .heroH1 {
+    grid-column: 1;
+    grid-row: 2;
+    margin-bottom: 0;
+    align-self: center;
+  }
+  .heroSub {
+    grid-column: 1;
+    grid-row: 3;
+    max-width: 480px;
+    margin-bottom: 2rem;
+  }
+  .heroBtns { grid-column: 1; grid-row: 4; }
+  .heroMini { grid-column: 1 / -1; grid-row: 5; }
+  .heroVisual {
+    grid-column: 2;
+    grid-row: 2 / 5;
+    align-self: center;
+    justify-self: center;
+  }
+  .heroRing { width: 340px; height: 340px; }
+  .heroImage { width: 300px; height: 300px; }
+}
 
 @keyframes fadeUp {
   from { opacity: 0; transform: translateY(24px); }
@@ -69,10 +109,13 @@
 }
 .hmi span { font-size: 13px; color: rgba(255,255,255,.85); font-weight: 500; }
 
-/* HERO RIGHT */
-.heroRight {
-  display: flex; align-items: center; justify-content: center;
-  position: relative; z-index: 2; padding: 3rem;
+/* HERO VISUAL */
+.heroVisual {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  z-index: 2;
 }
 .heroRing {
   width: 380px; height: 380px; border-radius: 50%;
@@ -84,10 +127,12 @@
 .heroRing::before {
   content: ''; position: absolute; inset: 0; border-radius: 50%;
   border: 1px solid rgba(240,192,32,.18);
+  z-index: 0;
 }
 .heroRing::after {
   content: ''; position: absolute; inset: 18px; border-radius: 50%;
   border: 1px solid rgba(240,192,32,.08);
+  z-index: 0;
 }
 @keyframes float {
   0%, 100% { transform: translateY(0); }
@@ -95,12 +140,14 @@
 }
 
 .heroImage {
-  width: 300px;
-  height: 300px;
+  width: 340px;
+  height: 340px;
+  max-width: 100%;
   border-radius: 50%;
-  object-fit: cover;
+  object-fit: contain;
   position: relative;
   z-index: 1;
+  display: block;
 }
 
 .hfCard {
@@ -108,6 +155,7 @@
   background: rgba(255,255,255,.97);
   border-radius: 10px; padding: 12px 18px;
   box-shadow: 0 12px 40px rgba(0,0,0,.28);
+  z-index: 3;
 }
 .hfTop { top: 40px; right: -10px; }
 .hfBot { bottom: 50px; left: -15px; }
@@ -232,10 +280,11 @@
    RESPONSIVE
 ===================== */
 @media (max-width: 900px) {
-  .hero { grid-template-columns: 1fr; min-height: auto; }
-  .heroTxt { padding: 4rem 1.25rem 2rem; }
-  .heroH1 { font-size: 44px; }
-  .heroRight { display: none; }
+  .hero { min-height: auto; }
+  .heroTxt { padding: 4rem 1.25rem 2rem; display: block; }
+  .heroHeadline { display: block; margin-bottom: 0; }
+  .heroH1 { font-size: 44px; margin-bottom: 1.8rem; }
+  .heroVisual { display: none; }
   .statsBar { grid-template-columns: repeat(2, 1fr); }
   .stat { border-right: none; border-bottom: 1px solid rgba(0,0,0,.06); }
   .stat:nth-child(odd) { border-right: 1px solid rgba(0,0,0,.06); }
