@@ -61,7 +61,7 @@ export default function Navbar() {
           ))}
         </ul>
 
-        <Link href="/contact" className={`btn-fire ${styles.cta}`}>Book a Session</Link>
+        <Link href="/contact#book-session" className={`btn-fire ${styles.cta}`}>Book a Session</Link>
 
         <button
           className={styles.hamburger}
@@ -91,7 +91,7 @@ export default function Navbar() {
               </li>
             ))}
           </ul>
-          <Link href="/contact" className="btn-fire" style={{ marginTop: '1.5rem', display: 'block', textAlign: 'center' }} onClick={() => setMenuOpen(false)}>
+          <Link href="/contact#book-session" className="btn-fire" style={{ marginTop: '1.5rem', display: 'block', textAlign: 'center' }} onClick={() => setMenuOpen(false)}>
             Book a Session
           </Link>
         </div>

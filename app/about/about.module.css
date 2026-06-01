@@ -1,0 +1,69 @@
+.about2col {
+  background: #fff;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 5rem;
+  align-items: start;
+}
+.quals { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 1.8rem; }
+
+/* Quote Card */
+.quoteCard { border-radius: 10px; overflow: hidden; box-shadow: 0 20px 60px rgba(0,0,0,.1); margin-bottom: 1.5rem; }
+.qcTop {
+  background: linear-gradient(135deg, #111, #1c0d08);
+  padding: 2.8rem; position: relative; overflow: hidden;
+}
+.qcTop::before {
+  content: ''; position: absolute; top: -40px; right: -40px;
+  width: 180px; height: 180px; border-radius: 50%;
+  background: radial-gradient(circle, rgba(240,192,32,.15), transparent 70%);
+}
+.qcQ {
+  font-family: 'Cormorant Garamond', serif; font-size: 21px;
+  font-style: italic; color: #fff; line-height: 1.75; position: relative; z-index: 1;
+}
+.qcBot {
+  background: var(--warm); padding: 1.5rem 2.8rem;
+  display: flex; justify-content: space-between; align-items: center;
+}
+.qcName { font-size: 14px; font-weight: 700; color: var(--black); }
+.qcSub { font-size: 11px; color: var(--muted); margin-top: 3px; }
+.mediaBox { background: var(--warm); border-radius: 8px; padding: 1.5rem; }
+
+/* Timeline */
+.tlWrap { display: grid; grid-template-columns: 1fr 1fr; gap: 4rem; margin-top: 3rem; }
+.timeline { position: relative; padding-left: 2.5rem; }
+.timeline::before {
+  content: ''; position: absolute; left: 0; top: 0; bottom: 0; width: 2px;
+  background: linear-gradient(180deg, var(--gold), var(--orange), var(--red), var(--purple));
+}
+.tlItem { position: relative; padding-bottom: 2.5rem; padding-left: 2rem; }
+.tlDot {
+  position: absolute; left: -2.85rem; top: 5px;
+  width: 14px; height: 14px; border-radius: 50%; border: 2px solid #fff;
+  background: var(--orange); box-shadow: 0 0 0 2px var(--orange);
+  display: block;
+}
+.tlYear { font-size: 11px; letter-spacing: 2px; color: var(--orange); font-weight: 700; text-transform: uppercase; margin-bottom: 4px; }
+.tlTitle { font-family: 'Cormorant Garamond', serif; font-size: 20px; font-weight: 500; color: var(--black); margin-bottom: 6px; }
+.tlBody { font-size: 14px; color: var(--muted); line-height: 1.8; font-weight: 300; }
+
+/* Collab */
+.collabGrid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1rem; margin-top: 3rem; }
+.collabCard {
+  background: var(--warm); border-radius: 8px; padding: 1.5rem;
+  text-align: center; transition: all .3s;
+}
+.collabCard:hover { transform: translateY(-3px); box-shadow: 0 10px 30px rgba(0,0,0,.08); }
+.collabName { font-size: 13px; font-weight: 700; color: var(--black); }
+.collabType { font-size: 11px; color: var(--muted); margin-top: 4px; letter-spacing: 1px; text-transform: uppercase; }
+
+/* Responsive */
+@media (max-width: 900px) {
+  .about2col { grid-template-columns: 1fr; gap: 2.5rem; }
+  .tlWrap { grid-template-columns: 1fr; gap: 2rem; }
+  .collabGrid { grid-template-columns: repeat(2, 1fr); }
+}
+@media (max-width: 480px) {
+  .collabGrid { grid-template-columns: 1fr; }
+}

@@ -1,0 +1,84 @@
+.healIntro {
+  background: #fff;
+  display: grid; grid-template-columns: 1fr 1fr;
+  gap: 5rem; align-items: center;
+}
+
+.healVisual {
+  background: linear-gradient(135deg, #100815, #1c0d08);
+  border-radius: 12px; padding: 2.5rem;
+  position: relative; overflow: hidden;
+}
+.healVisual::before {
+  content: ''; position: absolute; top: -60px; right: -60px;
+  width: 250px; height: 250px; border-radius: 50%;
+  background: radial-gradient(circle, rgba(139,63,192,.25), transparent 65%);
+}
+.healVisual::after {
+  content: ''; position: absolute; bottom: -40px; left: -40px;
+  width: 180px; height: 180px; border-radius: 50%;
+  background: radial-gradient(circle, rgba(240,192,32,.18), transparent 65%);
+}
+.hmRows { display: flex; flex-direction: column; gap: .8rem; position: relative; z-index: 1; }
+.hmRow {
+  display: flex; align-items: flex-start; gap: 1rem;
+  padding: 1rem; background: rgba(255,255,255,.06);
+  border-radius: 8px; border: 1px solid rgba(255,255,255,.1);
+}
+.hmIco { font-size: 20px; min-width: 34px; text-align: center; }
+.hmName { font-size: 14px; color: #fff; font-weight: 600; }
+.hmDesc { font-size: 12px; color: rgba(255,255,255,.5); margin-top: 2px; }
+
+/* Heal Cards */
+.healGrid {
+  display: grid; grid-template-columns: repeat(2, 1fr);
+  gap: 1.5rem; margin-top: 3rem;
+}
+.healCard {
+  background: #fff; border-radius: 10px; padding: 2.5rem;
+  box-shadow: 0 4px 16px rgba(0,0,0,.06); transition: all .3s;
+  position: relative; overflow: hidden;
+}
+.healCard::before { content: ''; position: absolute; top: 0; left: 0; right: 0; height: 4px; }
+.healCard:nth-child(1)::before { background: linear-gradient(90deg, var(--gold), var(--orange)); }
+.healCard:nth-child(2)::before { background: linear-gradient(90deg, var(--orange), var(--red)); }
+.healCard:nth-child(3)::before { background: linear-gradient(90deg, var(--red), var(--purple)); }
+.healCard:nth-child(4)::before { background: linear-gradient(90deg, var(--purple), var(--purple-lt)); }
+.healCard:hover { transform: translateY(-5px); box-shadow: 0 18px 44px rgba(0,0,0,.12); }
+.healIcon { font-size: 36px; margin-bottom: 1.2rem; }
+.healName { font-family: 'Cormorant Garamond', serif; font-size: 26px; font-weight: 500; color: var(--black); margin-bottom: .8rem; }
+.healDesc { font-size: 14px; color: var(--muted); line-height: 1.9; font-weight: 300; }
+.healBens { list-style: none; margin-top: 1.2rem; display: flex; flex-direction: column; gap: .5rem; }
+.healBens li {
+  font-size: 13px; color: var(--muted); display: flex; gap: .6rem; font-weight: 300;
+}
+.healBens li::before { content: '✦'; color: var(--orange); font-size: 10px; margin-top: 3px; flex-shrink: 0; }
+
+/* Reiki */
+.reikiSec { background: linear-gradient(135deg, #100815, #111); padding: 6rem 4.5rem; }
+.reiki2col {
+  display: grid; grid-template-columns: 1fr 1fr;
+  gap: 5rem; align-items: start;
+}
+.reikiLevels { display: flex; flex-direction: column; gap: 1rem; margin-top: 2rem; }
+.rl {
+  background: rgba(255,255,255,.06); border: 1px solid rgba(255,255,255,.1);
+  border-radius: 8px; padding: 1.5rem; position: relative;
+}
+.rl::before {
+  content: ''; position: absolute; left: 0; top: 0; bottom: 0;
+  width: 3px; border-radius: 2px 0 0 2px;
+}
+.rl:nth-child(1)::before { background: var(--gold); }
+.rl:nth-child(2)::before { background: var(--orange); }
+.rl:nth-child(3)::before { background: var(--red); }
+.rl:nth-child(4)::before { background: var(--purple); }
+.rlT { font-size: 14px; color: #fff; font-weight: 700; margin-bottom: 4px; }
+.rlD { font-size: 13px; color: rgba(255,255,255,.5); line-height: 1.7; }
+
+@media (max-width: 900px) {
+  .healIntro { grid-template-columns: 1fr; gap: 2rem; }
+  .healGrid { grid-template-columns: 1fr; }
+  .reikiSec { padding: 3rem 1.25rem; }
+  .reiki2col { grid-template-columns: 1fr; gap: 2.5rem; }
+}

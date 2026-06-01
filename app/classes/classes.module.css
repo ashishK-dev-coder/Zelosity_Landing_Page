@@ -1,0 +1,94 @@
+.classesGrid {
+  display: grid; grid-template-columns: repeat(2, 1fr);
+  gap: 1.5rem; margin-top: 3rem;
+}
+.classCard {
+  background: #fff; border-radius: 10px; overflow: hidden;
+  box-shadow: 0 4px 20px rgba(0,0,0,.06); transition: all .3s;
+}
+.classCard:hover { transform: translateY(-4px); box-shadow: 0 18px 44px rgba(0,0,0,.12); }
+.ccTop { padding: 2.5rem; position: relative; }
+.ccTop::before {
+  content: ''; position: absolute; top: 0; left: 0; right: 0; height: 4px;
+}
+.classCard:nth-child(1) .ccTop::before { background: linear-gradient(90deg, var(--gold), var(--orange)); }
+.classCard:nth-child(2) .ccTop::before { background: linear-gradient(90deg, var(--orange), var(--red)); }
+.classCard:nth-child(3) .ccTop::before { background: linear-gradient(90deg, var(--red), var(--purple)); }
+.classCard:nth-child(4) .ccTop::before { background: linear-gradient(90deg, var(--purple), var(--purple-lt)); }
+.classCard:nth-child(5) .ccTop::before { background: linear-gradient(90deg, var(--gold-dk), var(--gold)); }
+.classCard:nth-child(6) .ccTop::before { background: linear-gradient(90deg, var(--orange), var(--gold)); }
+.ccIcon { font-size: 36px; margin-bottom: 1rem; }
+.ccName { font-family: 'Cormorant Garamond', serif; font-size: 26px; font-weight: 500; color: var(--black); margin-bottom: .8rem; }
+.ccDesc { font-size: 14px; color: var(--muted); line-height: 1.85; font-weight: 300; }
+.ccTags { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 1.2rem; }
+.ctag {
+  font-size: 10px; font-weight: 700; letter-spacing: 1px;
+  text-transform: uppercase; padding: 4px 12px; border-radius: 40px;
+  background: var(--warm); color: var(--muted);
+}
+.ccBot {
+  padding: 1.5rem 2.5rem; background: var(--warm);
+  border-top: 1px solid rgba(0,0,0,.06);
+  display: flex; justify-content: space-between; align-items: center;
+}
+.ccLevel { font-size: 11px; letter-spacing: 1.5px; text-transform: uppercase; font-weight: 700; }
+.all { color: var(--orange); }
+.inter { color: var(--red); }
+.adv { color: var(--purple); }
+.ccDur { font-size: 12px; color: var(--muted); }
+
+/* Schedule */
+.schDark {
+  background: linear-gradient(135deg, var(--black), #1c0d08);
+  padding: 5rem 4.5rem;
+}
+.schGrid {
+  display: grid; grid-template-columns: repeat(3, 1fr);
+  gap: 1.2rem; margin-top: 2.5rem;
+}
+.schCard {
+  background: rgba(255,255,255,.06); border: 1px solid rgba(255,255,255,.1);
+  border-radius: 8px; padding: 1.5rem;
+}
+.schDay { font-size: 10px; letter-spacing: 3px; text-transform: uppercase; color: var(--gold); font-weight: 700; margin-bottom: .8rem; }
+.schCls { font-size: 14px; color: #fff; font-weight: 600; margin-bottom: 3px; }
+.schSep { height: 1px; background: rgba(255,255,255,.07); margin: .8rem 0; }
+.schTime { font-size: 12px; color: rgba(255,255,255,.5); }
+
+/* Corporate */
+.corp2col {
+  display: grid; grid-template-columns: 1fr 1fr;
+  gap: 4rem; align-items: center; margin-top: 3rem;
+}
+.corpPts { list-style: none; display: flex; flex-direction: column; gap: 1.2rem; }
+.corpPts li {
+  display: flex; gap: 1rem; align-items: flex-start;
+  font-size: 14px; color: var(--muted); line-height: 1.75; font-weight: 300;
+}
+.cpIco {
+  width: 34px; height: 34px; border-radius: 50%;
+  display: flex; align-items: center; justify-content: center;
+  font-size: 14px; flex-shrink: 0;
+}
+.cpIco.o { background: rgba(232,120,32,.12); }
+.cpIco.r { background: rgba(217,64,64,.1); }
+.cpIco.p { background: rgba(139,63,192,.1); }
+.corpCtaBox {
+  background: linear-gradient(135deg, #111, #1c0d08);
+  padding: 2.5rem; border-radius: 10px; text-align: center;
+}
+.corpCtaH {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 26px; color: #fff; margin-bottom: 1rem; font-weight: 300;
+}
+.corpCtaB { font-size: 13px; color: rgba(255,255,255,.6); margin-bottom: 1.5rem; line-height: 1.7; }
+
+@media (max-width: 900px) {
+  .classesGrid { grid-template-columns: 1fr; }
+  .schDark { padding: 3rem 1.25rem; }
+  .schGrid { grid-template-columns: repeat(2, 1fr); }
+  .corp2col { grid-template-columns: 1fr; gap: 2rem; }
+}
+@media (max-width: 480px) {
+  .schGrid { grid-template-columns: 1fr; }
+}
