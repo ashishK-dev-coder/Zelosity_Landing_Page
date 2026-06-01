@@ -19,7 +19,7 @@
 .logo {
   display: flex;
   align-items: center;
-  gap: 10px;
+  gap: 5px; /* Reduced gap */
   text-decoration: none;
   flex-shrink: 0;
 }
@@ -32,8 +32,8 @@
 }
 .brand sup { font-size: 9px; color: #aaa; }
 .logo img {
-  width: 40px;
-  height: 40px;
+  width: 60px;
+  height: 60px;
   object-fit: contain;
 }
 
@@ -148,4 +148,18 @@
   .hamburger { display: flex; }
   .drawer { display: block; }
   .nav { padding: 0 1.25rem; }
+}
+
+@media (max-width: 768px) {
+  .logo img {
+    width: 50px;
+    height: 50px;
+  }
+}
+
+@media (max-width: 480px) {
+  .logo img {
+    width: 60px;
+    height: 60px;
+  }
 }

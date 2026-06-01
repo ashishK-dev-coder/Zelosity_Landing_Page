@@ -40,7 +40,7 @@ export default function Navbar() {
     <>
       <nav className={`${styles.nav} ${scrolled ? styles.scrolled : ''}`}>
         <Link href="/" className={styles.logo}>
-            <Image src="/Logo.png" alt="Zelosity Logo" width={40} height={40} />
+            <Image src="/Logo.png" alt="Zelosity Logo" width={60} height={60} />
           <span className={styles.brand}>ZELOSITY<sup>®</sup></span>
         </Link>
 
