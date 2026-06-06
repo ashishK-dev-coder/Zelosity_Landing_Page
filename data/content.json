@@ -384,7 +384,7 @@
       "label": "How to Join",
       "heading": "Enroll in <em>3 Simple Steps</em>",
       "steps": [
-        { "n": "1", "t": "Contact Us", "d": "DM on Instagram <strong style=\"color: 'rgba(255,255,255,.7)'\">@apurvaa_yoga_</strong> or call <strong style=\"color: 'rgba(255,255,255,.7)'\">+91 98112 91012</strong> to confirm seat availability.", "color": "var(--gold)" },
+        { "n": "1", "t": "Contact Us", "d": "DM on Instagram <strong style=\"color: 'rgba(255,255,255,.7)'\">@apurva.yogatherapist</strong> or call <strong style=\"color: 'rgba(255,255,255,.7)'\">+91 98112 91012</strong> to confirm seat availability.", "color": "var(--gold)" },
         { "n": "2", "t": "Submit Payment", "d": "Complete the first installment payment to secure your place. Limited spots — early booking recommended.", "color": "var(--orange)" },
         { "n": "3", "t": "Start Your Journey", "d": "Receive all course materials, schedule and details before your first weekend session begins.", "color": "var(--purple-lt)" }
       ],
@@ -600,8 +600,8 @@
       "heading": "See More on <em>Instagram</em>",
       "body": "Follow <strong style=\"color: 'var(--black)'\">@apurvaa_yoga_</strong> for daily yoga inspiration, class updates, workshop announcements and behind-the-scenes moments from Zelosity.",
       "cta": {
-        "label": "📸 Follow @apurvaa_yoga_",
-        "href": "https://instagram.com/apurvaa_yoga_"
+        "label": "📸 Follow @apurva.yogatherapist",
+        "href": "https://instagram.com/apurva.yogatherapist"
       }
     }
   },
