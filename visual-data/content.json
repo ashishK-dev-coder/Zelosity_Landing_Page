@@ -1,0 +1,270 @@
+{
+  "_note": "Visual editor local data store. Edit via the visual editor UI. When finalizing, copy values into source files and delete this folder.",
+  "layout": {
+    "mainSectionOrder": [
+      "hero",
+      "trust",
+      "vsl",
+      "pain",
+      "heal",
+      "about",
+      "consult",
+      "testimonials",
+      "transformation",
+      "faq",
+      "urgency"
+    ]
+  },
+  "announcementBar": {
+    "text": "EARLY BIRD OFFER ENDS SOON | 2-Day Certified Hypnosis Mastery Workshop | Lunch Included | Certificate Awarded",
+    "ctaText": "Book your seat now",
+    "ctaHref": "#pricing"
+  },
+  "footer": {
+    "brandLine": "Dr. Anand Foundation, India | HealingLightHub.com",
+    "contactLine": "[Phone] | [Email] | [WhatsApp]",
+    "legalLine": "This is Brilliant "
+  },
+  "hero": {
+    "mainHeading": "Master the Art of Hypnosis in Just 2 Days.",
+    "subLine1": "Change Your Mind.",
+    "subLine2": "Change Your Clients.",
+    "subLine3": "Change Your Life.",
+    "trustLine1": "Trusted by 1,000+ trained professionals. Rated 4.9/5 by past participants.",
+    "trustLine2": "Led by Dr. Anand Kharat | India's Master of Masters in Hypnosis",
+    "lunchNote": "Lunch & Certificate Included. Seats strictly limited.",
+    "highlights": [
+      {
+        "label": "Dates",
+        "value": "14-15 June 2026"
+      },
+      {
+        "label": "Venue",
+        "value": "Pune, Maharashtra"
+      },
+      {
+        "label": "Timing",
+        "value": "10:00 AM - 6:00 PM"
+      },
+      {
+        "label": "Language",
+        "value": "Hindi, Marathi & English"
+      },
+      {
+        "label": "Certificate",
+        "value": "Internationally Recognised"
+      },
+      {
+        "label": "Seats",
+        "value": "Strictly Limited"
+      }
+    ]
+  },
+  "trust": {
+    "eyebrow": "Trust signals & social proof",
+    "heading": "Why Thousands Trust Dr. Anand Kharat",
+    "stats": [
+      {
+        "value": "4.9 / 5",
+        "label": "Average Rating"
+      },
+      {
+        "value": "1,000+",
+        "label": "Professionals Trained"
+      },
+      {
+        "value": "10+ Years",
+        "label": "Clinical & Training Experience"
+      },
+      {
+        "value": "20+ Cities",
+        "label": "Pan-India Participant Reach"
+      }
+    ]
+  },
+  "outcomes": {
+    "eyebrow": "What you'll gain",
+    "heading": "Skills Most Practitioners Spend Years Trying to Acquire",
+    "items": [
+      {
+        "title": "Instant Induction Techniques",
+        "text": "Learn practical induction methods you can practice inside the room."
+      },
+      {
+        "title": "Stress, Anxiety & Fear Relief",
+        "text": "Work with subconscious patterns that keep reactions repeating."
+      },
+      {
+        "title": "Break Habits at the Source",
+        "text": "Use hypnotic suggestion and structured protocols responsibly."
+      },
+      {
+        "title": "Confidence & Performance",
+        "text": "Install focus, calm, and confidence for personal goals."
+      },
+      {
+        "title": "Tools for Practitioners",
+        "text": "Add a powerful modality to coaching or healing work."
+      },
+      {
+        "title": "Personal Transformation",
+        "text": "Experience self-hypnosis and subconscious change yourself."
+      }
+    ]
+  },
+  "curriculum": {
+    "eyebrow": "The curriculum",
+    "heading": "Two Days. Zero Fluff. Complete Mastery.",
+    "days": [
+      {
+        "day": "Day 1",
+        "title": "Science & Skill",
+        "topics": [
+          "Subconscious Science",
+          "Inductions",
+          "Deepening",
+          "Self-Hypnosis"
+        ]
+      },
+      {
+        "day": "Day 2",
+        "title": "Advanced Application",
+        "topics": [
+          "Group Hypnosis",
+          "Post-Hypnotic Suggestions",
+          "Classical Methods",
+          "Supervised Practice"
+        ]
+      }
+    ]
+  },
+  "inclusions": {
+    "eyebrow": "Inclusions",
+    "heading": "Everything You Get When You Register",
+    "items": [
+      "2 Days Live Training",
+      "Certified Certificate",
+      "Lifetime Community Access",
+      "Bonus Resources & Scripts",
+      "2 Days Lunch",
+      "Workshop Manual"
+    ]
+  },
+  "faq": {
+    "eyebrow": "FAQ",
+    "heading": "Questions Before You Book?",
+    "items": [
+      {
+        "question": "Do I need prior experience?",
+        "answer": "No. The workshop is beginner-friendly and structured for first-time learners."
+      },
+      {
+        "question": "Is hypnosis safe?",
+        "answer": "Yes. You will learn safe, ethical, and medically informed methods under supervision."
+      },
+      {
+        "question": "Can I use this professionally?",
+        "answer": "Yes. Coaches, healers, therapists, and wellness professionals can use these tools responsibly."
+      },
+      {
+        "question": "Which language will be used?",
+        "answer": "The workshop will be conducted in Hindi, Marathi, and English."
+      }
+    ]
+  },
+  "finalCta": {
+    "eyebrow": "Final call to action",
+    "heading": "Don't Miss This. Seats Are Strictly Limited.",
+    "body": "You have been looking for a tool that works at a deeper level. This is that training.",
+    "buttonText": "Lock My Seat Now",
+    "buttonHref": "#pricing"
+  },
+  "previewVideo": {
+    "eyebrow": "Video teaser",
+    "heading": "See What Happens in the Room, And Why It Changes Everything",
+    "body": "Watch Dr. Anand Kharat demonstrate a live hypnosis session and hear directly from past participants about the transformations they experienced in just 48 hours.",
+    "embedUrl": "https://www.youtube.com/embed/fyoZPv8xpCo?start=56",
+    "embedTitle": "Workshop preview video",
+    "btn1Text": "Watch testimonials",
+    "btn1Href": "#video-testimonials",
+    "btn2Text": "Reserve your seat",
+    "btn2Href": "#pricing"
+  },
+  "videoTestimonials": {
+    "eyebrow": "Testimonial video",
+    "heading": "Real demonstrations, real experiences",
+    "videos": [
+      {
+        "id": "shaktipat-magnetism-hypnotism-1",
+        "title": "प्राचीन शक्तिपात, मैग्नेटिज्म और हिप्नोटिज्म का अद्भुत संगम",
+        "embedUrl": "https://www.youtube.com/embed/XlucfW18d80",
+        "description": "इस लाइव Demonstration में प्राचीन शक्तिपात ऊर्जा, मैग्नेटिज्म और आधुनिक Hypnotism Techniques का अनोखा अनुभव देखने को मिलता है।"
+      },
+      {
+        "id": "deep-hypnotic-experience",
+        "title": "सिर्फ कुछ सेकंड में गहरा हिप्नोटिक अनुभव",
+        "embedUrl": "https://www.youtube.com/embed/CYRPb6O0wqM",
+        "description": "इस गहरे सम्मोहन अनुभव में व्यक्ति तुरंत रिलैक्स अवस्था में पहुंचकर भीतर से शांति और सुकून महसूस करता है।"
+      },
+      {
+        "id": "handshake-hypnosis",
+        "title": "पलक झपकते ही हस्त स्पर्श से गहरे सम्मोहन का अनुभव",
+        "embedUrl": "https://www.youtube.com/embed/olj5yHMtNjs",
+        "description": "इस लाइव Handshake Hypnosis Demonstration में कई लोगों को सिर्फ एक स्पर्श के माध्यम से गहरी ट्रांस अवस्था में ले जाया गया है।"
+      },
+      {
+        "id": "shaktipat-magnetism-hypnotism-2",
+        "title": "प्राचीन शक्तिपात, मैग्नेटिज्म और हिप्नोटिज्म का अद्भुत संगम",
+        "embedUrl": "https://www.youtube.com/embed/EpgWe5gcveI",
+        "description": "यह Powerful प्रक्रिया लोगों को किसी अदृश्य ऊर्जा और मानसिक आकर्षण का अनुभव कराती है।"
+      }
+    ]
+  },
+  "gallery": {
+    "eyebrow": "Past Workshop Photo Gallery",
+    "heading": "See the Room, the Practice, and the Energy",
+    "items": [
+      {
+        "id": "workshop-1",
+        "imageUrl": "/images/workshop/workshop-1.jpg",
+        "title": "Workshop photo 1",
+        "description": "Past workshop moment"
+      },
+      {
+        "id": "workshop-2",
+        "imageUrl": "/images/workshop/workshop-2.jpg",
+        "title": "Workshop photo 2",
+        "description": "Past workshop moment"
+      },
+      {
+        "id": "workshop-3",
+        "imageUrl": "/images/workshop/workshop-3.jpg",
+        "title": "Workshop photo 3",
+        "description": "Past workshop moment"
+      },
+      {
+        "id": "workshop-4",
+        "imageUrl": "/images/workshop/workshop-4.jpg",
+        "title": "Workshop photo 4",
+        "description": "Past workshop moment"
+      },
+      {
+        "id": "workshop-5",
+        "imageUrl": "/images/workshop/workshop-5.jpg",
+        "title": "Workshop photo 5",
+        "description": "Past workshop moment"
+      },
+      {
+        "id": "workshop-6",
+        "imageUrl": "/images/workshop/workshop-6.jpg",
+        "title": "Workshop photo 6",
+        "description": "Past workshop moment"
+      }
+    ]
+  },
+  "booking": {
+    "eyebrow": "Pricing, booking & guarantees",
+    "whatsappButtonText": "WhatsApp Us to Book",
+    "reservePrefix": "Reserve now with"
+  }
+}

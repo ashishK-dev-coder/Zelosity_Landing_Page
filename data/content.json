@@ -1,0 +1,680 @@
+{
+  "_note": "Edit this file to change all website copy. Save and refresh the page to see updates.",
+  
+  "_div_global": "================ GLOBAL (NAV & FOOTER) ================",
+  "global": {
+    "brand": {
+      "name": "ZELOSITY",
+      "sup": "®",
+      "logoUrl": "/brand/Logo.png",
+      "logoAlt": "Zelosity Logo"
+    },
+    "navbar": {
+      "links": [
+        { "href": "/", "label": "Home" },
+        { "href": "/about", "label": "About" },
+        { "href": "/classes", "label": "Classes" },
+        { "href": "/mttp", "label": "Meditation TTP" },
+        { "href": "/retreats", "label": "Retreats" },
+        { "href": "/healing", "label": "Healing" },
+        { "href": "/team", "label": "Team" },
+        { "href": "/gallery", "label": "Gallery" },
+        { "href": "/contact", "label": "Contact" }
+      ],
+      "cta": {
+        "label": "Book a Session",
+        "href": "/contact#book-session"
+      }
+    },
+    "footer": {
+      "subtitle": "The Future of Wellness · Pitampura, Delhi",
+      "links": [
+        { "href": "/", "label": "Home" },
+        { "href": "/about", "label": "About" },
+        { "href": "/classes", "label": "Classes" },
+        { "href": "/mttp", "label": "Programs" },
+        { "href": "/healing", "label": "Healing" },
+        { "href": "/contact", "label": "Contact" }
+      ],
+      "copyright": "© 2025 Zelosity by Apurva Saxena"
+    }
+  },
+
+  "_div_home": "================ HOME PAGE ================",
+  "home": {
+    "metadata": {
+      "title": "Zelosity® — The Future of Wellness | Yoga & Holistic Healing Delhi",
+      "description": "Ancient wisdom, modern transformation. E-RYT500 certified yoga, meditation teacher training, reiki healing in Pitampura, Delhi."
+    },
+    "hero": {
+      "eyeBrow": "The Future of Wellness",
+      "headline": "Where Yoga<br /><em className=\"gtext\">Meets Holistic</em><br /><span style={{ color: 'rgba(255,255,255,.92)' }}>Healing</span>",
+      "image": "/hero/Hero-section.png",
+      "imageAlt": "Zelosity yoga class",
+      "badge1": {
+        "tag": "Certified",
+        "value": "E-RYT 500 · RPYT"
+      },
+      "badge2": {
+        "tag": "Experience",
+        "value": "18+",
+        "sub": "Years of Teaching"
+      },
+      "subtext": "Ancient wisdom, modern transformation — guided by internationally certified E-RYT500 instructor Apurva Saxena at Zelosity, Pitampura, Delhi.",
+      "buttons": [
+        { "label": "Explore Classes", "href": "/classes", "type": "btn-fire" },
+        { "label": "Meditation TTP", "href": "/mttp", "type": "btn-gold" }
+      ],
+      "miniContact": [
+        { "label": "Instagram", "value": "@apurva.yogatherapist" },
+        { "label": "Phone", "value": "+91 99531 73966" },
+        { "label": "Location", "value": "Pitampura, Delhi" }
+      ]
+    },
+    "stats": [
+      { "n": "200+", "l": "Online Sessions" },
+      { "n": "15+", "l": "Corporate Brands" },
+      { "n": "500h", "l": "Yoga Alliance" },
+      { "n": "10+", "l": "Yoga Styles" }
+    ],
+    "pillars": {
+      "label": "What We Offer",
+      "heading": "Explore Our <em>Classes & Healing</em>",
+      "items": [
+        { "icon": "🌿", "name": "Yoga Classes", "desc": "Hatha, Vinyasa, Kundalini, Dance Yoga, Yin and more — for all levels, in-studio and online.", "link": "/classes", "color": "var(--gold-dk)", "linkLabel": "View Classes →" },
+        { "icon": "🧘", "name": "Meditation TTP", "desc": "Certified Meditation Teacher Training Program — 4 weekends, Yoga Alliance recognised.", "link": "/mttp", "color": "var(--red)", "linkLabel": "View Program →" },
+        { "icon": "🏔️", "name": "Wellness Retreats", "desc": "5-day immersive retreats in the Himalayas — Yoga, Sound Healing, NLP, Hypnotherapy and sacred temple trails.", "link": "/retreats", "color": "var(--purple)", "linkLabel": "View Retreats →" }
+      ],
+      "cta": { "label": "View All Classes", "href": "/classes" }
+    },
+    "aboutTeaser": {
+      "label": "Meet the Founder",
+      "heading": "Apurva Saxena —<br /><em>15+ Years of Transformation</em>",
+      "body": "Internationally certified E-RYT500, RPYT, YACEP yoga educator. Founder of Zelosity & Fitness Groovee. Lead teacher for SimpliFit India. Reebok India ambassador. Featured on ABP News and All India Radio.",
+      "cta": { "label": "Read Full Story", "href": "/about" },
+      "quote": "\"Yoga is not just a practice — it is a path to rediscovering your true self.\"",
+      "quoteAuthor": "— Apurva Saxena, Founder Zelosity",
+      "tags": [
+        { "text": "E-RYT 500", "colorClass": "g" },
+        { "text": "RPYT", "colorClass": "o" },
+        { "text": "YACEP", "colorClass": "r" },
+        { "text": "MA Yoga", "colorClass": "p" },
+        { "text": "Reiki Grand Master", "colorClass": "g" }
+      ]
+    },
+    "testimonial": {
+      "label": "What Students Say",
+      "quote": "\"Apurva's teaching goes beyond yoga postures — she creates a genuine space for deep healing and self-discovery. Truly extraordinary.\"",
+      "author": "— Student, Zelosity Meditation Teacher Training Program",
+      "cta": { "label": "Join a Class Today", "href": "/contact#book-session" }
+    },
+    "brands": {
+      "label": "Trusted by Leading Brands & Corporates",
+      "items": ["Reebok","Reliance","Adobe","HUL","Ernst & Young","PepsiCo","Myntra","Walmart","IBM Asia Pacific","Pinkathon","Sumitomo","Kotak Securities"]
+    }
+  },
+
+  "_div_about": "================ ABOUT PAGE ================",
+  "about": {
+    "metadata": {
+      "title": "About Zelosity & Apurva Saxena | E-RYT500 Yoga Educator Delhi",
+      "description": "Learn about Apurva Saxena — internationally certified E-RYT500, RPYT yoga educator, Reiki Grand Master, NLP Coach and founder of Zelosity, Pitampura Delhi."
+    },
+    "hero": {
+      "label": "Our Story",
+      "title": "About <em class=\"gtext\">Zelosity</em> &amp;<br/>Apurva Saxena",
+      "subtitle": "An internationally certified yoga educator, healer and mindfulness expert with over 15 years of transformative teaching experience."
+    },
+    "bio": {
+      "label": "The Founder",
+      "heading": "A Life Devoted<br /><em>to Yoga & Healing</em>",
+      "paragraphs": [
+        "Internationally certified with Yoga Alliance, Apurva is a Hatha Yoga Master with RYT 500 & RPYT. Her expertise spans Hatha, Kundalini, Ashtanga, Yin Yoga and Dance Yoga. She is also lead teacher for corporate wellness firm SimpliFit, India.",
+        "She runs both <strong>Zelosity</strong> (Yoga School) and <strong>Fitness Groovee</strong> (Yoga Studio) in New Delhi — both affiliated with Yoga Alliance International.",
+        "Her Chair Yoga was practiced by over 2,00,000 Reliance employees on International Yoga Day 2019. She was featured on ABP News and was a panelist on All India Radio."
+      ],
+      "quals": [
+        { "c": "g", "t": "E-RYT 500" }, { "c": "o", "t": "RPYT" }, { "c": "r", "t": "YACEP" }, { "c": "p", "t": "MA Yoga" },
+        { "c": "g", "t": "Reiki Grand Master" }, { "c": "o", "t": "NLP Coach" }, { "c": "r", "t": "PLR Therapist" },
+        { "c": "p", "t": "Hypnotherapist" }, { "c": "g", "t": "Pilates ISSA" }, { "c": "o", "t": "Dance Yoga" }
+      ],
+      "quote": "\"Yoga is not just a practice — it is a path to rediscovering your true self and realigning with your highest potential.\"",
+      "quoteName": "Apurva Saxena",
+      "quoteSub": "Founder, Zelosity · Pitampura, Delhi",
+      "quoteBadge": "ABP News",
+      "mediaLabel": "Media & Recognition",
+      "mediaText": "<strong style=\"color: 'var(--black)'\">ABP News</strong> · <strong style=\"color: 'var(--black)'\">All India Radio</strong> · <strong style=\"color: 'var(--black)'\">Reebok India Ambassador</strong> · <strong style=\"color: 'var(--black)'\">Reliance Industries</strong> · International Yoga Festival Rishikesh · Ministry of Ayush, Govt of India · Delhi Tourism · India International Centre"
+    },
+    "timeline": {
+      "label": "Career Journey",
+      "heading": "A <em>Journey of Learning</em> & Growth",
+      "timeline1": [
+        { "year": "2010", "title": "Hatha Yoga Training", "body": "First formal training at The Yoga Guru Academy, affiliated with Yoga Alliance International." },
+        { "year": "2013", "title": "500hr Master Level", "body": "Completed 500 hours Master level in Hatha Life Transformational Yoga at Sri Ma School. Studied Chakra Science. Began Reiki practice." },
+        { "year": "2014", "title": "Grand Master Level", "body": "Completed Grand Master level. Personally trained by Swami Vidyananda, founder of Life Transformational Yoga." }
+      ],
+      "timeline2": [
+        { "year": "2014–15", "title": "Reebok India Ambassador", "body": "Led weekly yoga sessions for 400–500 people at Raahgiri, Connaught Place on behalf of Reebok India." },
+        { "year": "2016–18", "title": "Mokshaytan Yog Affiliation", "body": "Fitness Groovee affiliated with Mokshaytan Yog Sansthan — Ministry of Ayush, Govt of India. Licensed to teach Certificate & Diploma courses." },
+        { "year": "2020–Now", "title": "Zelosity & Global Reach", "body": "Founded Zelosity; led 200+ online sessions; corporate wellness for Reliance, Adobe, HUL, Walmart & more; teaching for Sangha Yoga, San Francisco." }
+      ]
+    },
+    "collaborations": {
+      "label": "Collaborations & Affiliations",
+      "heading": "Where We've <em>Made an Impact</em>",
+      "items": [
+        { "name": "SimpliFit India", "type": "Corporate Wellness" },
+        { "name": "Sangha Yoga SF", "type": "International Teaching" },
+        { "name": "Yoga Alliance", "type": "E-RYT 500 · RPYT · YACEP" },
+        { "name": "Ministry of Ayush", "type": "Govt Affiliation" },
+        { "name": "Reebok India", "type": "Brand Ambassador" },
+        { "name": "Pinkathon", "type": "Wellness Partner" },
+        { "name": "India Int'l Centre", "type": "Workshops" },
+        { "name": "Delhi Tourism", "type": "Events" }
+      ],
+      "cta": { "label": "Connect With Us", "href": "/contact#book-session" }
+    }
+  },
+
+  "_div_classes": "================ CLASSES PAGE ================",
+  "classes": {
+    "metadata": {
+      "title": "Yoga Classes | Zelosity Delhi — Hatha, Vinyasa, Kundalini & More",
+      "description": "Explore yoga classes at Zelosity Pitampura: Hatha, Vinyasa, Kundalini, Dance Yoga, Yin, Prenatal and more. All levels welcome, in-studio & online."
+    },
+    "hero": {
+      "label": "Our Offerings",
+      "title": "Yoga <em class=\"gtext\">Classes</em>",
+      "subtitle": "From dynamic flows to meditative yin — our diverse class offerings meet you exactly where you are, at every stage of your journey."
+    },
+    "allClasses": {
+      "label": "All Classes",
+      "heading": "Find Your <em>Perfect Practice</em>",
+      "items": [
+        { "icon": "🌿", "name": "Hatha Yoga", "desc": "The foundation of all yoga styles — connecting breath with movement for strength, flexibility and inner stillness. Perfect for all levels.", "tags": ["Beginner Friendly", "Breath-Work", "Alignment"], "level": "All Levels", "dur": "60–75 min", "levelClass": "all" },
+        { "icon": "🔥", "name": "Vinyasa Flow", "desc": "A dynamic, creative practice linking movement with breath. Each class is uniquely sequenced to build heat, strength and meditative focus.", "tags": ["Dynamic", "Creative", "Strength"], "level": "All Levels", "dur": "60 min", "levelClass": "all" },
+        { "icon": "🌀", "name": "Kundalini Yoga", "desc": "A powerful technology of consciousness — using kriyas, breathwork, mantra and meditation to awaken your primal energy and expand awareness.", "tags": ["Mantra", "Breathwork", "Meditation"], "level": "Intermediate", "dur": "75–90 min", "levelClass": "inter" },
+        { "icon": "💃", "name": "Dance Yoga", "desc": "A joyful fusion of rhythmic movement, dance and yoga — unlocking creative expression, releasing stress and reconnecting you with the joy of movement.", "tags": ["Fun", "Expressive", "Cardio"], "level": "All Levels", "dur": "60 min", "levelClass": "all" },
+        { "icon": "🌙", "name": "Yin Yoga", "desc": "Slow, meditative practice targeting deep connective tissues. Postures are held for several minutes to release deep tension and cultivate inner stillness.", "tags": ["Restorative", "Deep Stretch", "Meditative"], "level": "All Levels", "dur": "75 min", "levelClass": "all" },
+        { "icon": "🤱", "name": "Prenatal Yoga", "desc": "Safe, nurturing yoga specially designed for expectant mothers — supporting physical well-being, emotional balance and a conscious connection with your baby.", "tags": ["Safe", "Nurturing", "Postpartum"], "level": "All Levels", "dur": "60 min", "levelClass": "all" }
+      ]
+    },
+    "schedule": {
+      "label": "Weekly Schedule",
+      "heading": "Class <em>Schedule</em>",
+      "items": [
+        { "day": "Monday", "cls": "Hatha Yoga", "time": "7:00 AM · 6:30 PM" },
+        { "day": "Tuesday", "cls": "Vinyasa Flow", "time": "7:30 AM · 7:00 PM" },
+        { "day": "Wednesday", "cls": "Kundalini Yoga", "time": "6:30 AM · 6:00 PM" },
+        { "day": "Thursday", "cls": "Dance Yoga", "time": "8:00 AM · 7:30 PM" },
+        { "day": "Friday", "cls": "Yin Yoga", "time": "7:00 AM · 6:00 PM" },
+        { "day": "Saturday", "cls": "Prenatal Yoga", "time": "9:00 AM · 11:00 AM" },
+        { "day": "Sunday", "cls": "Meditation", "time": "7:00 AM · 10:00 AM" },
+        { "day": "Weekdays", "cls": "Online Classes", "time": "Flexible Timing" },
+        { "day": "Corporate", "cls": "On-site / Virtual", "time": "Custom Schedule" }
+      ],
+      "cta": { "label": "Book Your Spot", "href": "/contact#book-session" }
+    },
+    "corporate": {
+      "label": "Corporate Wellness",
+      "heading": "Bring Zelosity to <em>Your Organisation</em>",
+      "points": [
+        { "ico": "o", "icon": "🏢", "text": "Customised yoga & wellness programs tailored to your team's needs, schedule and goals." },
+        { "ico": "r", "icon": "💻", "text": "Available on-site at your office or virtual — seamlessly integrated into your corporate wellness policy." },
+        { "ico": "p", "icon": "📊", "text": "Proven results: reduced stress, improved productivity, and higher employee satisfaction across 15+ brands." }
+      ],
+      "ctaBox": {
+        "heading": "Ready to Transform Your Team?",
+        "body": "Contact us to discuss a customised corporate yoga & wellness programme tailored to your organisation's needs and culture.",
+        "cta": { "label": "Enquire Now", "href": "/contact#book-session" }
+      }
+    }
+  },
+
+  "_div_healing": "================ HEALING PAGE ================",
+  "healing": {
+    "metadata": {
+      "title": "Holistic Healing | Reiki, Hypnotherapy, NLP, PLR — Zelosity Delhi",
+      "description": "Explore healing modalities at Zelosity: Reiki Grand Master healing, Hypnotherapy, NLP Coaching, Past Life Regression, Inner Child Healing and Art & Movement Therapy."
+    },
+    "hero": {
+      "label": "Holistic Therapies",
+      "title": "Healing <em class=\"gtext\">Modalities</em>",
+      "subtitle": "True wellness goes beyond physical exercise — it's about emotional healing, mental clarity and spiritual growth through integrative practices."
+    },
+    "intro": {
+      "label": "Integrative Healing",
+      "heading": "Where Ancient Wisdom<br /><em>Meets Modern Science</em>",
+      "paragraphs": [
+        "At Zelosity, healing is not one-size-fits-all. Apurva combines deep expertise across yoga, energy healing, hypnotherapy and creative arts to create personalised, multi-dimensional healing journeys.",
+        "Every modality addresses the root cause — not just the symptom — empowering you to realign with your true potential and experience lasting transformation."
+      ],
+      "cta": { "label": "Book a Healing Session", "href": "/contact#book-session" },
+      "hmRows": [
+        { "icon": "✨", "name": "Reiki Grand Master", "desc": "Universal life force energy healing" },
+        { "icon": "🌀", "name": "Hypnotherapy", "desc": "Subconscious mind reprogramming" },
+        { "icon": "🧠", "name": "NLP Coaching", "desc": "Neuro-linguistic programming" },
+        { "icon": "🔮", "name": "PLR Therapy", "desc": "Past Life Regression" },
+        { "icon": "👶", "name": "Inner Child Healing", "desc": "Emotional wound resolution" },
+        { "icon": "🎨", "name": "Art & Movement Therapy", "desc": "Creative expression as medicine" }
+      ]
+    },
+    "therapies": {
+      "label": "Deep Dive",
+      "heading": "Our <em>Healing Therapies</em>",
+      "modalities": [
+        { "icon": "✨", "name": "Reiki Healing", "desc": "As a Reiki Grand Master, Apurva channels universal life force energy to clear blockages, restore energetic balance and accelerate healing in body, mind and spirit.", "bens": ["Reduces stress and anxiety deeply", "Accelerates physical recovery", "Clears energetic blockages", "Deepens meditation practice"] },
+        { "icon": "🌀", "name": "Hypnotherapy & NLP", "desc": "Access the subconscious mind to identify and release deep-seated patterns, fears and limiting beliefs. NLP provides practical tools for lasting behaviour change and peak performance.", "bens": ["Overcome fears and phobias", "Break unwanted habits", "Build confidence and clarity", "Reprogram limiting beliefs"] },
+        { "icon": "🔮", "name": "Past Life Regression (PLR)", "desc": "A deeply transformative therapy that accesses memories from previous lifetimes to understand recurring patterns, resolve karmic relationships and heal present-life challenges at their root.", "bens": ["Understand life patterns", "Resolve unexplained fears", "Heal karmic wounds", "Find life purpose clarity"] },
+        { "icon": "🎨", "name": "Art & Movement Therapy", "desc": "An integrative approach using creative expression, somatic movement and inner child healing to process trauma, release suppressed emotions and reconnect with authentic self-expression.", "bens": ["Process trauma safely", "Reconnect with creativity", "Release suppressed emotions", "Heal the inner child"] }
+      ]
+    },
+    "reiki": {
+      "label": "Energy Healing",
+      "heading": "The Reiki <em>Journey at Zelosity</em>",
+      "body": "Apurva began her Reiki journey in 2013, which opened an entirely new dimension of understanding the spiritual body and how it heals itself. She has since attained Grand Master level and integrates Reiki into individual healing sessions and group yoga practice.",
+      "cta": { "label": "Book a Reiki Session", "href": "/contact#book-session" },
+      "levelsLabel": "Reiki Levels Offered",
+      "levels": [
+        { "t": "Level 1 — Shoden (Foundation)", "d": "Introduction to Reiki energy, self-healing techniques and the five Reiki principles for daily living." },
+        { "t": "Level 2 — Okuden (Advanced)", "d": "Sacred symbols, distance healing and working with others. Deepens the practitioner's healing channel." },
+        { "t": "Level 3 — Shinpiden (Master)", "d": "Master symbol, advanced techniques and personal mastery. Deepens spiritual connection." },
+        { "t": "Grand Master Level", "d": "Teaching lineage, attunements and full ability to initiate and train other Reiki practitioners." }
+      ]
+    }
+  },
+
+  "_div_mttp": "================ MTTP PAGE ================",
+  "mttp": {
+    "metadata": {
+      "title": "Zelosity® — Meditation Teacher Training Program | Delhi",
+      "description": "Certified Meditation Teacher Training Program — 4 weekends, Yoga Alliance recognised. Led by Apurva Saxena in Pitampura, Delhi."
+    },
+    "hero": {
+      "label": "Yoga Alliance Certified · 4 Weekends",
+      "title": "Meditation Teacher<br /><em class=\"gtext\">Training Program</em>",
+      "subtitle": "A transformative journey to becoming a certified meditation teacher — blending ancient wisdom, modern healing science, breathwork, and subconscious mind techniques at Zelosity, Delhi.",
+      "buttons": [
+        { "label": "Enroll Now", "type": "btn-gold" },
+        { "label": "View Curriculum", "type": "btn-outline", "style": { "borderColor": "rgba(255,255,255,.35)", "color": "#fff" } }
+      ]
+    },
+    "stats": [
+      { "n": "4", "l": "Weekends", "color": "var(--gold-dk)" },
+      { "n": "3hrs", "l": "Per Session", "color": "var(--orange)" },
+      { "n": "5", "l": "Core Modules", "color": "var(--red)" },
+      { "n": "YA", "l": "Alliance Certified", "color": "var(--purple)" }
+    ],
+    "overview": {
+      "label": "Program Overview",
+      "heading": "A Complete Journey Into<br /><em>Meditation Mastery</em>",
+      "paragraphs": [
+        "The Meditation Teacher Training Program at Zelosity is designed to guide aspiring teachers through a deep exploration of meditation practices. Whether you are new to meditation or looking to deepen your understanding and teaching skills, this program offers a comprehensive curriculum that blends ancient wisdom with modern techniques.",
+        "Led personally by Apurva Saxena — E-RYT500, Hypnotherapist, Reiki Grand Master and NLP Coach — every session is designed to work on multiple levels: the intellectual, the experiential and the transformational."
+      ],
+      "infoCards": [
+        { "label": "Dates", "val": "Starting Jan 2026", "color": "var(--gold-dk)", "border": "var(--gold)" },
+        { "label": "Timing", "val": "11 AM – 2 PM", "color": "var(--orange)", "border": "var(--orange)" },
+        { "label": "Format", "val": "Weekends Only", "color": "var(--red)", "border": "var(--red)" },
+        { "label": "Location", "val": "Pitampura, Delhi", "color": "var(--purple)", "border": "var(--purple)" }
+      ],
+      "instructor": {
+        "label": "Your Instructor",
+        "name": "Apurva Saxena",
+        "title": "E-RYT 500 · Reiki Grand Master · NLP Coach",
+        "desc": "An accomplished meditation and yoga educator with extensive experience, Apurva combines Yoga, Hypnotherapy, Reiki and NLP to support deep personal transformation.",
+        "tags": [
+          { "t": "E-RYT 500", "c": "g" }, { "t": "RPYT", "c": "o" }, { "t": "YACEP", "c": "r" }, { "t": "MA Yoga", "c": "p" },
+          { "t": "Reiki Grand Master", "c": "g" }, { "t": "NLP Coach", "c": "o" }, { "t": "PLR Therapist", "c": "r" }, { "t": "Hypnotherapist", "c": "p" }
+        ]
+      }
+    },
+    "learningOutcomes": {
+      "label": "Learning Outcomes",
+      "heading": "In This Program, <em>You Will...</em>",
+      "items": [
+        { "icon": "🧘", "title": "Master Meditation Fundamentals", "desc": "Learn the fundamentals of meditation, mindfulness, and relaxation techniques from ancient traditions and modern science.", "border": "var(--gold)" },
+        { "icon": "🧠", "title": "Understand the Subconscious Mind", "desc": "Understand how meditation impacts brainwaves, the subconscious mind, and enhances personal growth and emotional healing.", "border": "var(--orange)" },
+        { "icon": "🌬️", "title": "Master Practical Techniques", "desc": "Master guided meditation, breathwork, affirmations, visualizations and other evidence-based practices for daily use.", "border": "var(--red)" },
+        { "icon": "🎓", "title": "Gain Teaching Skills", "desc": "Gain skills to teach meditation in various settings — from one-on-one coaching sessions to large group classes and workshops.", "border": "var(--purple)" },
+        { "icon": "💆", "title": "Cultivate Emotional Resilience", "desc": "Cultivate emotional resilience, mental clarity, and physical wellness through sustained, structured practice and self-inquiry.", "border": "var(--gold-dk)" },
+        { "icon": "✨", "title": "Build Your Healing Practice", "desc": "Explore the mind-body connection and how meditation can aid in self-healing, creating a sustainable personal and professional practice.", "border": "var(--purple-lt)" }
+      ]
+    },
+    "curriculum": {
+      "label": "5-Module Curriculum",
+      "heading": "What You'll <em>Study</em>",
+      "body": "Each weekend covers a complete module — carefully sequenced to build your knowledge, deepen your practice and develop your confidence as a teacher. Sessions run 11 AM to 2 PM every weekend over 4 consecutive weekends.",
+      "details": [
+        { "l": "Duration", "v": "4 Weekends" },
+        { "l": "Session Time", "v": "11 AM – 2 PM" },
+        { "l": "Each Session", "v": "3 Hours" },
+        { "l": "Location", "v": "Pitampura, Delhi" },
+        { "l": "Certification", "v": "Yoga Alliance" },
+        { "l": "Level", "v": "All Levels Welcome" }
+      ],
+      "modules": [
+        { "n": "01", "s": "Introduction to Meditation", "sub": "Explore the roots and evolution of meditation practices across traditions. Understand different schools and their approaches." },
+        { "n": "02", "s": "Subconscious Mind & Brainwaves", "sub": "Learn how meditation impacts brain activity, theta/alpha states, and triggers emotional healing at the subconscious level." },
+        { "n": "03", "s": "Practical Techniques", "sub": "Guided meditation, breathwork (pranayama), affirmations, visualizations and mindfulness-based interventions — hands-on practice." },
+        { "n": "04", "s": "Creating a Meditation Practice", "sub": "Build your personal meditation routine. Learn how to structure, sequence and teach others in one-on-one and group settings." },
+        { "n": "05", "s": "Healing Through Meditation", "sub": "Explore the mind-body connection, how meditation aids self-healing, integrating healing modalities and building a teaching business." }
+      ]
+    },
+    "whoShouldAttend": {
+      "label": "Is This For You?",
+      "heading": "Who Should <em>Attend</em>",
+      "items": [
+        { "icon": "🌱", "title": "Aspiring Meditation Teachers", "desc": "You want to teach meditation professionally and need a credible, internationally recognised Yoga Alliance certification." },
+        { "icon": "🧘", "title": "Yoga Practitioners", "desc": "You already teach yoga and want to integrate meditation as a dedicated offering — expanding your teaching toolkit." },
+        { "icon": "💆", "title": "Personal Growth Seekers", "desc": "You are on a healing journey and want structured, guided tools for emotional resilience, mental clarity and spiritual growth." }
+      ]
+    },
+    "benefits": {
+      "label": "Program Benefits",
+      "heading": "What Makes This Program <em>Different</em>",
+      "items": [
+        { "icon": "🏆", "bg": "rgba(240,192,32,.12)", "title": "Yoga Alliance Certified", "desc": "Internationally recognised certificate that lets you teach anywhere in the world." },
+        { "icon": "👁️", "bg": "rgba(232,120,32,.1)", "title": "Holistic Approach", "desc": "Combines meditation with Reiki, NLP, Hypnotherapy and subconscious healing — unique to Zelosity." },
+        { "icon": "📅", "bg": "rgba(217,64,64,.09)", "title": "Weekend Friendly", "desc": "Only 4 weekends total — designed for working professionals with busy weekday schedules." },
+        { "icon": "🤝", "bg": "rgba(139,63,192,.09)", "title": "Small Group Size", "desc": "Limited seats ensure personal attention, deeper practice, and a close-knit learning community." }
+      ]
+    },
+    "enrollment": {
+      "label": "How to Join",
+      "heading": "Enroll in <em>3 Simple Steps</em>",
+      "steps": [
+        { "n": "1", "t": "Contact Us", "d": "DM on Instagram <strong style=\"color: 'rgba(255,255,255,.7)'\">@apurvaa_yoga_</strong> or call <strong style=\"color: 'rgba(255,255,255,.7)'\">+91 98112 91012</strong> to confirm seat availability.", "color": "var(--gold)" },
+        { "n": "2", "t": "Submit Payment", "d": "Complete the first installment payment to secure your place. Limited spots — early booking recommended.", "color": "var(--orange)" },
+        { "n": "3", "t": "Start Your Journey", "d": "Receive all course materials, schedule and details before your first weekend session begins.", "color": "var(--purple-lt)" }
+      ],
+      "buttons": [
+        { "label": "Register Now", "type": "btn-gold" },
+        { "label": "Ask a Question", "type": "btn-outline", "style": { "borderColor": "rgba(255,255,255,.3)", "color": "#fff" } }
+      ]
+    }
+  },
+
+  "_div_retreats": "================ RETREATS PAGE ================",
+  "retreats": {
+    "metadata": {
+      "title": "Zelosity® — Wellness Retreats | Himalayan Healing Retreats",
+      "description": "5-day immersive wellness retreats in the Himalayas — Yoga, Sound Healing, NLP, Hypnotherapy and sacred temple trails with Apurva Saxena."
+    },
+    "hero": {
+      "label": "Heal With Apurvaa Retreats",
+      "title": "Escape.<br /><em style=\"font-style: italic; background: linear-gradient(100deg,var(--gold) 0%,var(--orange) 30%,var(--red) 60%,var(--purple) 100%); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text\">Heal.</em><br />Transform.",
+      "subtitle": "Soul-nourishing immersive wellness retreats nestled in the serene Himalayan mountains — where Yoga, Sound Healing, Hypnotherapy, NLP, Kirtan and Sacred Temple Trails converge for a life-changing experience.",
+      "buttons": [
+        { "label": "Upcoming Retreat", "type": "btn-gold" },
+        { "label": "View Past Retreat", "type": "btn-outline", "style": { "borderColor": "rgba(255,255,255,.3)", "color": "#fff" } }
+      ],
+      "meta": [
+        { "label": "Location", "val": "Mukteshwar, Uttarakhand" },
+        { "label": "Resort", "val": "Dharohar Resort" },
+        { "label": "Duration", "val": "5 Days / 4 Nights" }
+      ],
+      "pillsTitle": "Healing Experiences",
+      "pills": ["🧘 Yoga", "🎵 Sound Healing", "🌀 Hypnotherapy", "🧠 NLP", "🎨 Art Therapy", "💃 Dance Therapy", "🕉️ Kirtan", "🔥 Fire Ceremony"],
+      "stats": [
+        { "n": "7", "label": "Sacred Power Places", "color": "var(--gold)" },
+        { "n": "6", "label": "Healing Modalities", "color": "var(--orange)" },
+        { "n": "4", "label": "Yoga Forms", "color": "var(--red)" },
+        { "n": "5", "label": "Days of Transformation", "color": "var(--purple-lt)" }
+      ]
+    },
+    "about": {
+      "label": "5-Day Wellness Retreat",
+      "heading": "Dharohar Resort, Mukteshwar<br /><em>10th – 14th April 2026</em>",
+      "paragraphs": [
+        "Join us for a soul-nourishing 5-day wellness retreat nestled in the serene mountains at Dharohar Resort, Mukteshwar — one of the most spiritually charged destinations in Uttarakhand.",
+        "Each day is thoughtfully designed to peel away stress and conditioning, open your heart to healing, and reconnect you with your truest self — through Yoga, Sound Healing, NLP, Hypnotherapy, Art Therapy, Dance Movement Therapy, Kirtan, and a sacred Fire Ceremony."
+      ],
+      "travelTitle": "Travel Included",
+      "travelDesc": "Round-trip Shatabdi Express (Executive Class) from Delhi to Kathgodam · Pickup & drop from Kathgodam station to Dharohar Resort · All sightseeing by Traveller/Bus · En-route Kainchi Dham Darshan",
+      "includedTitle": "What's Included",
+      "includedItems": [
+        "Stay in Premium Rooms (Twin Sharing)",
+        "Two Meals daily + Hi-Tea",
+        "6 Powerful Healing Modalities",
+        "4 Yoga Forms throughout the retreat",
+        "All Group Therapies & Healing Sessions",
+        "Visits to 7 Spiritual Power Places & Waterfall",
+        "Round-trip train travel (Shatabdi Executive Class)",
+        "Pickup & drop from Kathgodam station"
+      ],
+      "pricing": [
+        { "label": "Per Person", "price": "₹42,000", "sub": "All-Inclusive", "color": "var(--gold)" },
+        { "label": "Couple Package", "price": "₹39,600", "sub": "Per Person", "color": "var(--orange)" }
+      ],
+      "bookingTitle": "Booking Policy",
+      "bookingDesc": "Booking amount: <strong style=\"color: 'var(--black)'\">₹20,000</strong> · Non-refundable but transferable to another person · No refund policy applies."
+    },
+    "itinerary": {
+      "label": "Day-by-Day",
+      "heading": "The <em>5-Day Itinerary</em>",
+      "days": [
+        { "n": "01", "date": "10th April", "title": "Arrival & Welcome", "gradient": "linear-gradient(135deg,var(--gold-dk),var(--orange))", "cols": [{ "label": "Travel Day", "color": "var(--gold-dk)", "items": ["Travel via Shatabdi Express to Kathgodam", "En-route Kainchi Dham Darshan (sacred temple)", "Lunch on the way to Mukteshwar"], "arrow": "var(--orange)" }, { "label": "Evening at Resort", "color": "var(--orange)", "items": ["Check-in at Dharohar Resort, Mukteshwar", "Welcome Sound Bath & Healing Session"], "arrow": "var(--orange)" }] },
+        { "n": "02", "date": "11th April", "title": "Inner Healing & Expression", "gradient": "linear-gradient(135deg,var(--orange),var(--red))", "cols": [{ "label": "Morning", "color": "var(--orange)", "items": ["7:00 AM — Hatha Yoga with Live Acoustic Guitar", "8:30–9:00 AM — Breakfast at the café", "10:30 AM–2:00 PM — NLP Session"], "arrow": "var(--red)" }, { "label": "NLP Focus & Evening", "color": "var(--red)", "items": ["Releasing self-limiting beliefs", "Healing fear of judgment & criticism", "5:00 PM Hi-Tea · 6–7 PM Dance Movement Therapy"], "arrow": "var(--red)" }] },
+        { "n": "03", "date": "12th April", "title": "Spiritual Connection & Letting Go", "gradient": "linear-gradient(135deg,var(--red),var(--purple))", "cols": [{ "label": "Morning & Day", "color": "var(--red)", "items": ["7:00 AM — Kundalini Yoga & Meditation", "Post-breakfast visit to Mukteshwar Temple", "Waterfall Visit with Letting-Go Activity"], "arrow": "var(--purple)" }, { "label": "Evening Ceremony", "color": "var(--purple)", "items": ["Shiva–Shakti Meditation & Dance", "Kirtan — Sacred Chanting Circle"], "arrow": "var(--purple)" }] },
+        { "n": "05", "date": "14th April", "title": "Integration & Completion", "gradient": "linear-gradient(135deg,var(--gold-dk),var(--gold))", "titleColor": "#1a1a1a", "cols": [{ "label": "Final Sessions", "color": "var(--gold-dk)", "items": ["🔥 Fire Meditation & Auto Writing", "✨ Future Progression Session"], "arrow": "var(--gold-dk)" }, { "label": "Departure", "color": "var(--orange)", "items": ["Check-out from Dharohar Resort", "Departure with a transformed heart 🙏"], "arrow": "var(--orange)" }] }
+      ],
+      "day4": {
+        "n": "04",
+        "date": "13th April",
+        "title": "Sacred Temples Trail",
+        "gradient": "linear-gradient(135deg,var(--purple),var(--purple-lt))",
+        "label": "Full Day Sacred Journey",
+        "temples": [
+          { "icon": "🕉️", "name": "Kasaar Devi Temple", "sub": "Almora — Group Meditation" },
+          { "icon": "🔔", "name": "Jageshwar Dham", "sub": "Shaktipeeth & 8th Jyotirlinga" },
+          { "icon": "🙏", "name": "Golu Devta Temple", "sub": "Ancient Kumaoni deity temple" }
+        ]
+      }
+    },
+    "healing": {
+      "label": "What You'll Experience",
+      "heading": "8 <em>Healing Experiences</em> in 5 Days",
+      "experiences": [
+        { "icon": "🧘", "title": "Yoga", "sub": "Hatha, Kundalini, Vinyasa & Shiva-Shakti" },
+        { "icon": "🎵", "title": "Sound Healing", "sub": "Himalayan singing bowls, live acoustic guitar" },
+        { "icon": "🌀", "title": "Hypnotherapy", "sub": "Subconscious healing and pattern release" },
+        { "icon": "🧠", "title": "NLP Coaching", "sub": "Release limiting beliefs, fears & behaviours" },
+        { "icon": "🎨", "title": "Art Therapy", "sub": "Creative healing through expressive art" },
+        { "icon": "💃", "title": "Dance Movement", "sub": "Somatic release through expressive movement" },
+        { "icon": "🕉️", "title": "Kirtan", "sub": "Sacred chanting and devotional music" },
+        { "icon": "🔥", "title": "Fire Ceremony", "sub": "Integration, fire meditation & future progression" }
+      ]
+    },
+    "gallery": {
+      "label": "Retreat Moments",
+      "heading": "Glimpses from <em>Mukteshwar 2025</em>",
+      "images": [
+        { "bg": "linear-gradient(135deg,#1a2e1a,#2a4a28)", "icon": "🧘", "title": "Morning Hatha Yoga", "sub": "Terrace at Dharohar Resort" },
+        { "bg": "linear-gradient(135deg,#1a150a,#2e2514)", "icon": "🎸", "title": "Live Acoustic Guitar", "sub": "Yoga with live music" },
+        { "bg": "linear-gradient(135deg,#100815,#200a30)", "icon": "🎵", "title": "Sound Bowl Healing", "sub": "Outdoor sunset session" },
+        { "bg": "linear-gradient(135deg,#141414,#1a0a1a)", "icon": "🏔️", "title": "Group Yoga — Mountain Views", "sub": "Dharohar Resort terrace" },
+        { "bg": "linear-gradient(135deg,#1a0808,#300a0a)", "icon": "🥳", "title": "Our Retreat Family", "sub": "Transformed & joyful" },
+        { "bg": "linear-gradient(135deg,#1a1000,#2a2000)", "icon": "🔥", "title": "Fire Ceremony", "sub": "Final evening — integration" }
+      ]
+    },
+    "testimonials": {
+      "label": "Voices from the Retreat",
+      "heading": "What Participants <em>Experienced</em>",
+      "items": [
+        { "quote": "The 5 days in Mukteshwar were nothing short of magical. The combination of yoga, NLP and the sacred temple trail left me feeling completely renewed. I came back a different person.", "name": "Prachi S.", "role": "Retreat Participant 2025", "color": "var(--orange)" },
+        { "quote": "Apurva holds a space like no other teacher I've encountered. The Sound Bath on Day 1, the Fire Ceremony on Day 5 — every experience was deeply crafted. Already planning to come again.", "name": "Deepika M.", "role": "Retreat Participant 2025", "color": "var(--purple)" },
+        { "quote": "I signed up sceptical about hypnotherapy, but left a believer. The NLP session where we worked on letting go of limiting beliefs was life-changing. Dharohar Resort was breathtaking.", "name": "Rohit K.", "role": "Retreat Participant 2025", "color": "var(--gold-dk)" }
+      ]
+    },
+    "nextRetreat": {
+      "badge": "🌟 Limited Spots Available",
+      "heading": "Next Retreat<br /><em>Coming Soon</em>",
+      "body": "Stay tuned for the announcement of our next 5-Day Wellness Retreat in the Himalayas. Contact us to get on the priority waitlist and receive first access when dates go live.",
+      "details": [
+        { "label": "Duration", "val": "5 Days" },
+        { "label": "Venue", "val": "Himalayas", "border": "true" },
+        { "label": "Dates", "val": "TBA 2026" }
+      ],
+      "buttons": [
+        { "label": "Join the Waitlist", "type": "btn-gold" },
+        { "label": "Contact Us to Learn More", "type": "btn-outline", "style": { "borderColor": "rgba(255,255,255,.3)", "color": "#fff" } }
+      ]
+    }
+  },
+
+  "_div_team": "================ TEAM PAGE ================",
+  "team": {
+    "metadata": {
+      "title": "Our Team | Zelosity Yoga Studio Delhi",
+      "description": "Meet the certified yoga educators, healers and wellness practitioners behind Zelosity — united by a shared mission to transform lives."
+    },
+    "hero": {
+      "label": "The People Behind Zelosity",
+      "title": "Meet Our <em class=\"gtext\">Team</em>",
+      "subtitle": "A passionate collective of certified yoga educators, healers and wellness practitioners — united by a shared mission to transform lives."
+    },
+    "founder": {
+      "label": "Founder & Lead Educator",
+      "name": "Apurva Saxena",
+      "image": "/team/Founder.jpeg",
+      "badgeVal": "15+",
+      "badgeLbl": "Yrs Teaching",
+      "body": "Internationally certified E-RYT500, RPYT, YACEP yoga educator with a Master's in Yoga. Founder of Zelosity & Fitness Groovee, lead teacher for SimpliFit India, Reebok India ambassador, and featured on ABP News & All India Radio. With over 15 years of dedicated teaching, Apurva brings a rare synthesis of ancient yogic wisdom and modern healing modalities.",
+      "creds": [
+        { "v": "E-RYT 500", "l": "Yoga Alliance" }, { "v": "RPYT", "l": "Prenatal Yoga" },
+        { "v": "Reiki Grand Master", "l": "Energy Healing" }, { "v": "NLP Coach", "l": "Mind Coaching" },
+        { "v": "PLR Therapist", "l": "Past Life Regression" }, { "v": "Hypnotherapist", "l": "Subconscious Healing" }
+      ],
+      "cta": { "label": "Read Full Story", "href": "/about" }
+    },
+    "team": {
+      "label": "Our Team",
+      "heading": "The Zelosity <em>Family</em>",
+      "members": [
+        { "initials": "RP", "bg": "bg2", "name": "Riya Patel", "title": "Hatha & Vinyasa Instructor", "cert": "RYT 200", "certC": "o", "desc": "RYT 200 certified yoga teacher specialising in Hatha and Vinyasa flows. Known for her calm, nurturing teaching style and ability to make beginners feel instantly at ease.", "tags": ["Hatha", "Vinyasa", "Beginners"] },
+        { "initials": "MK", "bg": "bg3", "name": "Meera Kapoor", "title": "Kundalini & Meditation Guide", "cert": "RYT 500", "certC": "p", "desc": "A dedicated Kundalini practitioner with over 8 years of experience. Meera guides students through transformative breathwork and mantra practices that awaken inner energy.", "tags": ["Kundalini", "Meditation", "Breathwork"] },
+        { "initials": "SS", "bg": "bg4", "name": "Simran Sharma", "title": "Prenatal Yoga Specialist", "cert": "RPYT", "certC": "r", "desc": "Registered Prenatal Yoga Teacher (RPYT) with special training in postpartum recovery. Simran creates safe, empowering spaces for mothers at every stage of their journey.", "tags": ["Prenatal", "Postnatal", "Restorative"] },
+        { "initials": "AT", "bg": "bg5", "name": "Arjun Thakur", "title": "Ashtanga & Pilates Coach", "cert": "RYT 200", "certC": "g", "desc": "Trained in classical Ashtanga under a lineage teacher in Mysore and certified in Mat Pilates under ISSA. Arjun's classes focus on discipline, alignment and functional strength.", "tags": ["Ashtanga", "Pilates", "Strength"] },
+        { "initials": "NK", "bg": "bg6", "name": "Neha Khanna", "title": "Reiki Healer & Yin Instructor", "cert": "Reiki Master", "certC": "p", "desc": "Reiki Level 3 practitioner and Yin Yoga teacher trained under Apurva Saxena. Neha combines energy healing with slow, meditative yoga for a deeply restorative experience.", "tags": ["Reiki", "Yin Yoga", "Energy Healing"] },
+        { "initials": "PD", "bg": "bg2", "name": "Priya Dixit", "title": "Dance Yoga Facilitator", "cert": "Dance Yoga", "certC": "o", "desc": "A trained classical dancer and RYT 200 certified yoga teacher, Priya brings joyful, expressive energy to her Dance Yoga sessions — blending movement, music and mindfulness.", "tags": ["Dance Yoga", "Tabata", "Movement"] }
+      ]
+    },
+    "values": {
+      "label": "What Drives Us",
+      "heading": "Our <em>Core Values</em>",
+      "items": [
+        { "icon": "🌱", "title": "Authentic Practice", "desc": "Every teacher at Zelosity is a genuine, committed practitioner — not just an instructor. We teach from lived experience and personal transformation." },
+        { "icon": "🤝", "title": "Holistic Approach", "desc": "We honour the whole person — body, mind, and spirit. Every class and session is designed to address more than just the physical." },
+        { "icon": "📚", "title": "Lifelong Learning", "desc": "Our team continuously trains, studies and grows. We bring the latest evidence-based wellness practices alongside ancient yogic wisdom." },
+        { "icon": "💛", "title": "Compassionate Space", "desc": "Zelosity is a judgment-free sanctuary. Every student is welcomed exactly as they are, with kindness, patience and unconditional support." }
+      ]
+    },
+    "join": {
+      "label": "Join Us",
+      "heading": "Passionate About Yoga & <em>Wellness?</em>",
+      "body": "We're always looking for dedicated, certified yoga teachers and healers to join the Zelosity family. If you share our values, we'd love to hear from you.",
+      "cta": { "label": "Get in Touch", "href": "/contact#book-session" }
+    }
+  },
+
+  "_div_gallery": "================ GALLERY PAGE ================",
+  "gallery": {
+    "hero": {
+      "label": "Our Studio & Events",
+      "title": "The Zelosity <em class=\"gtext\">Gallery</em>",
+      "subtitle": "A glimpse into life at Zelosity — classes, workshops, corporate events, healing sessions and community moments that make us who we are."
+    },
+    "stats": [
+      { "n": "500+", "l": "Classes Conducted" },
+      { "n": "200+", "l": "Online Sessions" },
+      { "n": "50+", "l": "Corporate Events" },
+      { "n": "30000+", "l": "Students Transformed" }
+    ],
+    "browse": {
+      "label": "Browse",
+      "heading": "Moments of <em>Transformation</em>"
+    },
+    "instagram": {
+      "label": "Follow Along",
+      "heading": "See More on <em>Instagram</em>",
+      "body": "Follow <strong style=\"color: 'var(--black)'\">@apurvaa_yoga_</strong> for daily yoga inspiration, class updates, workshop announcements and behind-the-scenes moments from Zelosity.",
+      "cta": {
+        "label": "📸 Follow @apurvaa_yoga_",
+        "href": "https://instagram.com/apurvaa_yoga_"
+      }
+    }
+  },
+
+  "_div_contact": "================ CONTACT PAGE ================",
+  "contact": {
+    "faqs": [
+      { "q": "Do I need prior yoga experience to join?", "a": "No, most of our classes welcome complete beginners. Our instructors guide you through modifications suited to your ability. Certain advanced classes like Ashtanga do recommend prior experience." },
+      { "q": "How do I enroll in the Meditation Teacher Training Program?", "a": "Contact us via Instagram (@apurvaa_yoga_) or phone (+91 98112 91012), submit your first installment payment and you're enrolled. You will receive all course materials before the first weekend session." },
+      { "q": "Do you offer online classes?", "a": "Yes! We offer online virtual classes and corporate sessions. Apurva has delivered 200+ online sessions for international brands and regularly teaches for Sangha Yoga in San Francisco, California." },
+      { "q": "What individual healing sessions are available?", "a": "We offer one-on-one sessions in Reiki Healing, Hypnotherapy, NLP Coaching, Past Life Regression, Inner Child Healing and Art & Movement Therapy. Contact us to discuss which modality best suits your needs." },
+      { "q": "Is Zelosity affiliated with Yoga Alliance?", "a": "Yes. Apurva is E-RYT500, RPYT and YACEP (Continuing Education Provider) registered with Yoga Alliance International. All teacher training programs are Yoga Alliance certified." },
+      { "q": "Do you offer corporate yoga programs?", "a": "Absolutely. We have extensive corporate experience with brands like Reebok, Adobe, Ernst & Young, Reliance, Walmart, Myntra and more. We customise programs for your team's needs — on-site or online." }
+    ],
+    "services": [
+      "Regular Yoga Classes", "Meditation Teacher Training Program",
+      "Yoga Teacher Training (YTT 200/500)", "Prenatal Yoga",
+      "Reiki / Energy Healing", "Hypnotherapy & NLP Coaching",
+      "Past Life Regression (PLR)", "Inner Child Healing",
+      "Art & Movement Therapy", "Corporate Yoga Program"
+    ],
+    "hero": {
+      "label": "Get in Touch",
+      "title": "Visit <em class=\"gtext\">Zelosity</em>",
+      "subtitle": "Step into a sanctuary of healing and growth. We'd love to welcome you at our studio or connect online."
+    },
+    "contactInfo": {
+      "label": "Contact Information",
+      "heading": "Let's <em>Connect</em>",
+      "body": "Whether you want to join a class, enquire about a program, book a healing session, or bring Zelosity to your organisation — we're here for you.",
+      "rows": [
+        { "icon": "📍", "colorClass": "o", "label": "Studio Address", "val": "Shop No. 23, 1st Floor, DDA Market<br />KU Block, Pitampura, Delhi – 110034" },
+        { "icon": "📞", "colorClass": "r", "label": "Phone / WhatsApp", "val": "+91 99531 73966<br />+91 98112 91012" },
+        { "icon": "📸", "colorClass": "p", "label": "Instagram", "val": "@apurvaa_yoga_" },
+        { "icon": "🌐", "colorClass": "g", "label": "Website", "val": "zelosity.in" }
+      ],
+      "social": [
+        { "label": "📸 Instagram", "href": "https://instagram.com/apurva.yogatherapist", "colorClass": "ig" },
+        { "label": "💬 WhatsApp", "href": "https://wa.me/919953173966", "colorClass": "wa" }
+      ]
+    },
+    "form": {
+      "heading": "Send an Enquiry",
+      "success": {
+        "title": "Enquiry Sent!",
+        "desc": "Thank you! We'll get back to you within 24 hours. You can also reach us directly on WhatsApp at +91 99531 73966.",
+        "btn": "Send Another"
+      },
+      "fields": {
+        "nameLabel": "Full Name",
+        "namePlaceholder": "Your name",
+        "phoneLabel": "Phone",
+        "phonePlaceholder": "+91 XXXXX XXXXX",
+        "emailLabel": "Email Address",
+        "emailPlaceholder": "your@email.com",
+        "serviceLabel": "I'm Interested In",
+        "servicePlaceholder": "Select a service...",
+        "messageLabel": "Message",
+        "messagePlaceholder": "Tell us about yourself and what you're looking for..."
+      },
+      "submitBtn": "Submit Enquiry"
+    },
+    "location": {
+      "label": "Location",
+      "heading": "Find Us in <em>Pitampura, Delhi</em>",
+      "addr1": "Shop No. 23, 1st Floor, DDA Market",
+      "addr2": "KU Block, Pitampura, New Delhi – 110034",
+      "btn": "Open in Google Maps",
+      "href": "https://maps.google.com?q=Pitampura+DDA+Market+KU+Block+Delhi"
+    },
+    "faqSection": {
+      "label": "FAQ",
+      "heading": "Frequently Asked <em>Questions</em>"
+    }
+  }
+}

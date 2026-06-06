@@ -5,16 +5,10 @@ import Image from 'next/image';
 import { usePathname } from 'next/navigation';
 import styles from './Navbar.module.css';
 
-const links = [
-  { href: '/', label: 'Home' },
-  { href: '/about', label: 'About' },
-  { href: '/classes', label: 'Classes' },
-  { href: '/programs', label: 'Programs' },
-  { href: '/healing', label: 'Healing' },
-  { href: '/team', label: 'Team' },
-  { href: '/gallery', label: 'Gallery' },
-  { href: '/contact', label: 'Contact' },
-];
+import content from '@/data/content.json';
+const links = content.global.navbar.links;
+const brand = content.global.brand;
+const cta = content.global.navbar.cta;
 
 export default function Navbar() {
   const pathname = usePathname();
@@ -40,8 +34,8 @@ export default function Navbar() {
     <>
       <nav className={`${styles.nav} ${scrolled ? styles.scrolled : ''}`}>
         <Link href="/" className={styles.logo}>
-            <Image src="/brand/Logo.png" alt="Zelosity Logo" width={60} height={60} />
-          <span className={styles.brand}>ZELOSITY<sup>®</sup></span>
+            <Image src={brand.logoUrl} alt={brand.logoAlt} width={60} height={60} />
+          <span className={styles.brand}>{brand.name}<sup>{brand.sup}</sup></span>
         </Link>
 
         <ul className={styles.links}>
@@ -54,7 +48,7 @@ export default function Navbar() {
           ))}
         </ul>
 
-        <Link href="/contact#book-session" className={`btn-fire ${styles.cta}`}>Book a Session</Link>
+        <Link href={cta.href} className={`btn-fire ${styles.cta}`}>{cta.label}</Link>
 
         <button
           className={styles.hamburger}
@@ -84,8 +78,8 @@ export default function Navbar() {
               </li>
             ))}
           </ul>
-          <Link href="/contact#book-session" className="btn-fire" style={{ marginTop: '1.5rem', display: 'block', textAlign: 'center' }} onClick={() => setMenuOpen(false)}>
-            Book a Session
+          <Link href={cta.href} className="btn-fire" style={{ marginTop: '1.5rem', display: 'block', textAlign: 'center' }} onClick={() => setMenuOpen(false)}>
+            {cta.label}
           </Link>
         </div>
       </div>

@@ -2,91 +2,88 @@ import Link from 'next/link';
 import Navbar from '@/components/Navbar';
 import Footer from '@/components/Footer';
 import styles from './page.module.css';
+import contentData from '@/data/content.json';
+
+import { isAdminSession } from "@/lib/auth/session";
+import { loadVisualContent } from "@/lib/visual-data/loadContent";
+import { EditModeProvider } from "@/components/visual-editor/EditModeContext";
+import { EditorToolbar } from "@/components/visual-editor/EditorToolbar";
+import { SecretAdminLockButton } from "@/components/dev-cms/SecretAdminLockButton";
+import { EditableSection } from "@/components/visual-editor/EditableSection";
+import { EditableText } from "@/components/visual-editor/EditableText";
+import { EditableImage } from "@/components/visual-editor/EditableImage";
+
+const content = contentData.home;
 
 export const metadata = {
-  title: 'Zelosity® — The Future of Wellness | Yoga & Holistic Healing Delhi',
-  description: 'Ancient wisdom, modern transformation. E-RYT500 certified yoga, meditation teacher training, reiki healing in Pitampura, Delhi.',
+  title: content.metadata.title,
+  description: content.metadata.description,
 };
 
-const stats = [
-  { n: '200+', l: 'Online Sessions' },
-  { n: '15+', l: 'Corporate Brands' },
-  { n: '500h', l: 'Yoga Alliance' },
-  { n: '10+', l: 'Yoga Styles' },
-];
+export default async function Home() {
+  const [isAdmin, vc] = await Promise.all([isAdminSession(), Promise.resolve(loadVisualContent())]);
 
-const pillars = [
-  { icon: '🌿', name: 'Yoga Classes', desc: 'Hatha, Vinyasa, Kundalini, Dance Yoga, Yin and more — for all levels, in-studio and online.', link: '/classes', color: 'var(--gold-dk)', linkLabel: 'View Classes →' },
-  { icon: '🧘', name: 'Teacher Training', desc: 'Certified Meditation Teacher Training Program — 4 weekends, Yoga Alliance recognised.', link: '/programs', color: 'var(--red)', linkLabel: 'View Programs →' },
-  { icon: '✨', name: 'Holistic Healing', desc: 'Reiki, Hypnotherapy, NLP, PLR and Art & Movement Therapy for deep, lasting transformation.', link: '/healing', color: 'var(--purple)', linkLabel: 'View Healing →' },
-];
-
-const brands = ['Reebok','Reliance','Adobe','HUL','Ernst & Young','PepsiCo','Myntra','Walmart','IBM Asia Pacific','Pinkathon','Sumitomo','Kotak Securities'];
-
-export default function Home() {
   return (
-    <>
+    <EditModeProvider isEditMode={isAdmin} visualContent={vc}>
+      {!isAdmin && <SecretAdminLockButton />}
+      <EditorToolbar />
       <Navbar />
 
       {/* HERO */}
-      <section className={styles.hero}>
+      <EditableSection sectionId="home.hero" label="Hero" className={styles.hero}>
         <div className={styles.orb1} />
         <div className={styles.orb2} />
 
         <div className={styles.heroTxt}>
-          <div className={styles.hEye}>The Future of Wellness</div>
+          <div className={styles.hEye}><EditableText path="home.hero.eyeBrow" fallback={content.hero.eyeBrow} /></div>
 
           <div className={styles.heroHeadline}>
-            <h1 className={styles.heroH1}>
-              Where Yoga<br />
-              <em className="gtext">Meets Holistic</em><br />
-              <span style={{ color: 'rgba(255,255,255,.92)' }}>Healing</span>
-            </h1>
+            <h1 className={styles.heroH1}><EditableText path="home.hero.headline" fallback={content.hero.headline} isHtml={true} /></h1>
 
             <div className={styles.heroVisual}>
               <div className={styles.heroRing}>
-                {/* eslint-disable-next-line @next/next/no-img-element */}
-                <img
-                  src="/hero/Hero-section.png"
-                  alt="Zelosity yoga class"
+                <EditableImage
+                  path="home.hero.image"
+                  fallback={content.hero.image}
+                  alt={content.hero.imageAlt}
                   className={styles.heroImage}
                   width={300}
                   height={300}
-                  fetchPriority="high"
                 />
                 <div className={`${styles.hfCard} ${styles.hfTop}`}>
-                  <div className={styles.hfTag}><span className={styles.hfDot}/> Certified</div>
-                  <div className={styles.hfVal}>E-RYT 500 · RPYT</div>
+                  <div className={styles.hfTag}><span className={styles.hfDot}/> <EditableText path="home.hero.badge1.tag" fallback={content.hero.badge1.tag} /></div>
+                  <div className={styles.hfVal}><EditableText path="home.hero.badge1.value" fallback={content.hero.badge1.value} /></div>
                 </div>
                 <div className={`${styles.hfCard} ${styles.hfBot}`}>
-                  <div className={styles.hfTag}>Experience</div>
-                  <div className={styles.hfVal} style={{ fontSize: '22px', color: 'var(--orange)' }}>15+</div>
-                  <div style={{ fontSize: '12px', color: 'var(--muted)' }}>Years of Teaching</div>
+                  <div className={styles.hfTag}><EditableText path="home.hero.badge2.tag" fallback={content.hero.badge2.tag} /></div>
+                  <div className={styles.hfVal} style={{ fontSize: '22px', color: 'var(--orange)' }}><EditableText path="home.hero.badge2.value" fallback={content.hero.badge2.value} /></div>
+                  <div style={{ fontSize: '12px', color: 'var(--muted)' }}><EditableText path="home.hero.badge2.sub" fallback={content.hero.badge2.sub} /></div>
                 </div>
               </div>
             </div>
           </div>
 
           <p className={styles.heroSub}>
-            Ancient wisdom, modern transformation — guided by internationally certified E-RYT500 instructor Apurva Saxena at Zelosity, Pitampura, Delhi.
+            <EditableText path="home.hero.subtext" fallback={content.hero.subtext} />
           </p>
           <div className={styles.heroBtns}>
-            <Link href="/classes" className="btn-fire">Explore Classes</Link>
-            <Link href="/programs" className="btn-gold">Meditation TTP</Link>
+            {content.hero.buttons.map((btn, i) => (
+              <Link key={i} href={btn.href} className={btn.type}>{btn.label}</Link>
+            ))}
           </div>
           <div className={styles.heroMini}>
-            <div className={styles.hmi}><label>Instagram</label><span>@apurvaa_yoga_</span></div>
-            <div className={styles.hmi}><label>Phone</label><span>+91 99531 73966</span></div>
-            <div className={styles.hmi}><label>Location</label><span>Pitampura, Delhi</span></div>
+            {content.hero.miniContact.map((contact, i) => (
+              <div key={i} className={styles.hmi}><label>{contact.label}</label><span>{contact.value}</span></div>
+            ))}
           </div>
         </div>
-      </section>
+      </EditableSection>
 
       <div className="grad-line gbar" />
 
       {/* STATS */}
       <div className={styles.statsBar}>
-        {stats.map((s, i) => (
+        {content.stats.map((s, i) => (
           <div key={i} className={styles.stat}>
             <div className={styles.statN}>{s.n}</div>
             <div className={styles.statL}>{s.l}</div>
@@ -97,14 +94,13 @@ export default function Home() {
       {/* 3 PILLARS */}
       <section className={`sec ${styles.pillarsSection}`}>
         <div style={{ textAlign: 'center' }}>
-          <div className="sec-label r" style={{ display: 'inline-block' }}>What We Offer</div>
+          <div className="sec-label r" style={{ display: 'inline-block' }}>{content.pillars.label}</div>
         </div>
-        <h2 className="sec-h" style={{ textAlign: 'center', marginTop: '1rem' }}>
-          Explore Our <em>Classes & Healing</em>
+        <h2 className="sec-h" style={{ textAlign: 'center', marginTop: '1rem' }} dangerouslySetInnerHTML={{ __html: content.pillars.heading }}>
         </h2>
         <div className={styles.pillars3}>
-          {pillars.map((p, i) => (
-            <Link key={i} href={p.link} className={styles.pillarCard} style={{ borderColor: ['var(--gold)', 'var(--red)', 'var(--purple)'][i] }}>
+          {content.pillars.items.map((p, i) => (
+            <Link key={i} href={p.link} className={styles.pillarCard} style={{ borderColor: p.color }}>
               <div className={styles.pillarIcon}>{p.icon}</div>
               <div className={styles.pillarName}>{p.name}</div>
               <p className={styles.pillarDesc}>{p.desc}</p>
@@ -117,59 +113,56 @@ export default function Home() {
           ))}
         </div>
         <div style={{ textAlign: 'center', marginTop: '3rem' }}>
-          <Link href="/classes" className="btn-outline">View All Classes</Link>
+          <Link href={content.pillars.cta.href} className="btn-outline">{content.pillars.cta.label}</Link>
         </div>
       </section>
 
       {/* ABOUT TEASER */}
       <section className={`sec ${styles.aboutTeaser}`}>
         <div>
-          <div className="sec-label o">Meet the Founder</div>
-          <h2 className="sec-h">Apurva Saxena —<br /><em>15+ Years of Transformation</em></h2>
+          <div className="sec-label o">{content.aboutTeaser.label}</div>
+          <h2 className="sec-h" dangerouslySetInnerHTML={{ __html: content.aboutTeaser.heading }}></h2>
           <p className="sec-body" style={{ marginBottom: '1.5rem' }}>
-            Internationally certified E-RYT500, RPYT, YACEP yoga educator. Founder of Zelosity & Fitness Groovee.
-            Lead teacher for SimpliFit India. Reebok India ambassador. Featured on ABP News and All India Radio.
+            {content.aboutTeaser.body}
           </p>
-          <Link href="/about" className="btn-outline">Read Full Story</Link>
+          <Link href={content.aboutTeaser.cta.href} className="btn-outline">{content.aboutTeaser.cta.label}</Link>
         </div>
         <div className={styles.quoteBox}>
           <div className={styles.quoteText}>
-            "Yoga is not just a practice — it is a path to rediscovering your true self."
+            {content.aboutTeaser.quote}
           </div>
-          <div className={styles.quoteAuthor}>— Apurva Saxena, Founder Zelosity</div>
+          <div className={styles.quoteAuthor}>{content.aboutTeaser.quoteAuthor}</div>
           <div className={styles.quoteTags}>
-            <span className="qtag g">E-RYT 500</span>
-            <span className="qtag o">RPYT</span>
-            <span className="qtag r">YACEP</span>
-            <span className="qtag p">MA Yoga</span>
-            <span className="qtag g">Reiki Grand Master</span>
+            {content.aboutTeaser.tags.map((tag, i) => (
+              <span key={i} className={`qtag ${tag.colorClass}`}>{tag.text}</span>
+            ))}
           </div>
         </div>
       </section>
 
       {/* TESTIMONIAL */}
       <section className={styles.testiDark}>
-        <div className="sec-label r" style={{ textAlign: 'center', marginBottom: '1rem' }}>What Students Say</div>
+        <div className="sec-label r" style={{ textAlign: 'center', marginBottom: '1rem' }}>{content.testimonial.label}</div>
         <p className={styles.testiQ}>
-          "Apurva's teaching goes beyond yoga postures — she creates a genuine space for deep healing and self-discovery. Truly extraordinary."
+          {content.testimonial.quote}
         </p>
-        <div className={styles.testiA}>— Student, Zelosity Meditation Teacher Training Program</div>
+        <div className={styles.testiA}>{content.testimonial.author}</div>
         <div style={{ marginTop: '2rem' }}>
-          <Link href="/contact#book-session" className="btn-gold">Join a Class Today</Link>
+          <Link href={content.testimonial.cta.href} className="btn-gold">{content.testimonial.cta.label}</Link>
         </div>
       </section>
 
       {/* BRANDS */}
       <div className={styles.brands}>
-        <div className={styles.brandsLbl}>Trusted by Leading Brands & Corporates</div>
+        <div className={styles.brandsLbl}>{content.brands.label}</div>
         <div className={styles.brandsFlex}>
-          {brands.map((b, i) => (
+          {content.brands.items.map((b, i) => (
             <span key={i} className={styles.bchip}>{b}</span>
           ))}
         </div>
       </div>
 
       <Footer />
-    </>
+    </EditModeProvider>
   );
 }

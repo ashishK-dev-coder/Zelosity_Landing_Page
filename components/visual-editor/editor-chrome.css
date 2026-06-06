@@ -1,0 +1,365 @@
+/* Visual Editor Global Design System */
+
+/* Typography */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+
+.ve-editor-root {
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  color: #f8fafc;
+}
+
+/* Modals */
+.ve-modal-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 2000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(2, 6, 23, 0.7);
+  backdrop-filter: blur(12px);
+  padding: 1rem;
+}
+
+.ve-modal {
+  position: relative;
+  width: 100%;
+  max-width: 42rem;
+  background: rgba(15, 23, 42, 0.95);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 1.5rem;
+  box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.5);
+  padding: 2rem;
+  overflow: hidden;
+}
+
+.ve-modal-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1.5rem;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  padding-bottom: 1rem;
+}
+
+.ve-modal-title {
+  font-size: 1.25rem;
+  font-weight: 800;
+  color: #ffffff;
+  margin: 0;
+}
+
+.ve-modal-body {
+  max-height: 70vh;
+  overflow-y: auto;
+  padding-right: 0.5rem;
+}
+
+.ve-modal-body::-webkit-scrollbar {
+  width: 6px;
+}
+.ve-modal-body::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.2);
+  border-radius: 3px;
+}
+
+/* Buttons */
+.ve-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  padding: 0.75rem 1.25rem;
+  border-radius: 0.75rem;
+  font-weight: 700;
+  font-size: 0.875rem;
+  cursor: pointer;
+  transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+  border: none;
+}
+
+.ve-btn:active {
+  transform: scale(0.97);
+}
+
+.ve-btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.ve-btn-primary {
+  background: #3b82f6;
+  color: white;
+  box-shadow: 0 4px 14px 0 rgba(59, 130, 246, 0.39);
+}
+
+.ve-btn-primary:hover:not(:disabled) {
+  background: #2563eb;
+  box-shadow: 0 6px 20px rgba(59, 130, 246, 0.23);
+}
+
+.ve-btn-secondary {
+  background: rgba(255, 255, 255, 0.1);
+  color: white;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.ve-btn-secondary:hover:not(:disabled) {
+  background: rgba(255, 255, 255, 0.15);
+}
+
+.ve-btn-danger {
+  background: rgba(239, 68, 68, 0.2);
+  color: #fca5a5;
+  border: 1px solid rgba(239, 68, 68, 0.3);
+}
+
+.ve-btn-danger:hover:not(:disabled) {
+  background: rgba(239, 68, 68, 0.3);
+}
+
+.ve-btn-icon {
+  width: 2rem;
+  height: 2rem;
+  padding: 0;
+  border-radius: 9999px;
+  background: transparent;
+  color: #94a3b8;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.2s;
+  border: none;
+  cursor: pointer;
+}
+
+.ve-btn-icon:hover {
+  background: rgba(255, 255, 255, 0.1);
+  color: white;
+}
+
+/* Form Elements */
+.ve-form-group {
+  margin-bottom: 1.5rem;
+}
+
+.ve-label {
+  display: block;
+  font-size: 0.75rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: #94a3b8;
+  margin-bottom: 0.5rem;
+}
+
+.ve-input {
+  width: 100%;
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 0.75rem;
+  padding: 0.75rem 1rem;
+  color: white;
+  font-family: inherit;
+  font-size: 0.875rem;
+  transition: all 0.2s;
+  box-sizing: border-box;
+}
+
+.ve-input:focus {
+  outline: none;
+  border-color: #3b82f6;
+  background: rgba(255, 255, 255, 0.1);
+  box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.2);
+}
+
+.ve-textarea {
+  resize: vertical;
+  min-height: 100px;
+}
+
+/* In-Page Edit Elements (Pencils) */
+.ve-section-edit-btn {
+  position: absolute;
+  left: 1rem;
+  top: 1rem;
+  z-index: 100;
+  display: flex;
+  height: 2.5rem;
+  width: 2.5rem;
+  align-items: center;
+  justify-content: center;
+  border-radius: 9999px;
+  background: rgba(15, 23, 42, 0.9);
+  color: #3b82f6;
+  border: 1px solid rgba(59, 130, 246, 0.5);
+  box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.3);
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.ve-section-edit-btn:hover {
+  transform: scale(1.1);
+  background: #3b82f6;
+  color: white;
+  border-color: #3b82f6;
+}
+
+/* Editable Text Hover */
+.ve-editable-text {
+  position: relative;
+  display: inline-block;
+}
+
+.ve-editable-text-hover {
+  border-radius: 0.25rem;
+  transition: all 0.2s;
+  cursor: pointer;
+}
+
+.ve-editable-text-hover:hover {
+  background-color: rgba(59, 130, 246, 0.2);
+  box-shadow: 0 0 0 2px #3b82f6;
+}
+
+.ve-inline-pencil {
+  position: absolute;
+  top: -0.75rem;
+  right: -0.75rem;
+  display: flex;
+  height: 1.5rem;
+  width: 1.5rem;
+  align-items: center;
+  justify-content: center;
+  border-radius: 9999px;
+  background: #3b82f6;
+  color: white;
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.2);
+  opacity: 0;
+  transform: scale(0.8);
+  transition: all 0.2s;
+  pointer-events: none;
+  z-index: 50;
+}
+
+.ve-editable-text-hover:hover .ve-inline-pencil {
+  opacity: 1;
+  transform: scale(1);
+}
+
+/* EditableSection Classes */
+.ve-section {
+  position: relative;
+  transition: all 0.2s;
+  outline: 1px solid transparent;
+  outline-offset: 2px;
+}
+
+.ve-section.is-active {
+  outline: 2px solid #3b82f6;
+  outline-offset: 2px;
+}
+
+.ve-section:hover:not(.is-active) {
+  outline: 1px solid rgba(147, 197, 253, 0.5);
+}
+
+.ve-section-toolbar {
+  position: absolute;
+  right: 0.5rem;
+  top: 0.5rem;
+  z-index: 100;
+  display: flex;
+  flex-direction: row-reverse;
+  align-items: center;
+  gap: 0.375rem;
+  flex-wrap: wrap;
+  max-width: calc(100% - 1rem);
+}
+
+.ve-section-toolbar-grip {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 2rem;
+  width: 2rem;
+  cursor: grab;
+  background: rgba(255, 255, 255, 0.95);
+  border-radius: 9999px;
+  color: #64748b;
+  box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+  border: 1px solid #e2e8f0;
+  transition: colors 0.2s;
+}
+
+.ve-section-toolbar-grip:active {
+  cursor: grabbing;
+}
+
+.ve-section-toolbar-grip:hover {
+  color: #2563eb;
+}
+
+.ve-section-badge {
+  border-radius: 9999px;
+  background: #2563eb;
+  padding: 0.25rem 0.625rem;
+  font-size: 11px;
+  font-weight: 900;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: white;
+  box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+  pointer-events: none;
+}
+
+.ve-section-action-btn {
+  display: flex;
+  height: 2rem;
+  width: 2rem;
+  align-items: center;
+  justify-content: center;
+  border-radius: 9999px;
+  box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+  transition: all 0.2s;
+  background: white;
+  color: #334155;
+  border: 1px solid #e2e8f0;
+  cursor: pointer;
+}
+
+.ve-section-action-btn:active:not(:disabled) {
+  transform: scale(0.95);
+}
+
+.ve-section-action-btn:hover:not(:disabled) {
+  color: #2563eb;
+}
+
+.ve-section-action-btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+  background: rgba(255, 255, 255, 0.5);
+  color: #94a3b8;
+}
+
+.ve-section-action-btn.is-active {
+  background: #2563eb;
+  color: white;
+  border-color: #2563eb;
+}
+
+/* Drag & Drop controls (legacy) */
+.ve-draggable { position: relative; }
+.ve-draggable.is-dragging { opacity: 0.55; }
+.ve-draggable.is-drop-target { outline: 2px dashed rgb(59 130 246); outline-offset: 4px; }
+.ve-drag-controls { position: absolute; left: 0.5rem; top: 3.5rem; z-index: 110; display: flex; flex-direction: column; gap: 0.25rem; }
+.ve-drag-handle, .ve-section-drag-handle { display: flex; align-items: center; justify-content: center; width: 2rem; height: 2rem; border-radius: 9999px; border: 1px solid rgb(191 219 254); background: rgb(255 255 255 / 0.95); color: rgb(37 99 235); cursor: grab; box-shadow: 0 4px 12px rgb(15 23 42 / 0.12); }
+.ve-drag-move-buttons { display: flex; gap: 0.25rem; }
+.ve-drag-move-btn { display: flex; align-items: center; justify-content: center; width: 2rem; height: 2rem; border-radius: 9999px; border: 1px solid rgb(226 232 240); background: white; color: rgb(51 65 85); }
+.ve-section-draggable { margin-bottom: 0.25rem; }
+.ve-section-drag-label { position: absolute; left: 3rem; top: 3.5rem; z-index: 105; border-radius: 9999px; background: rgb(37 99 235); padding: 0.25rem 0.625rem; font-size: 10px; font-weight: 800; letter-spacing: 0.08em; text-transform: uppercase; color: white; pointer-events: none; }
+.card-list-editor-bar { display: flex; flex-wrap: wrap; gap: 0.5rem; margin: 0.75rem 0; }
+.card-list-editor-add, .card-list-editor-remove { border-radius: 9999px; padding: 0.375rem 0.75rem; font-size: 12px; font-weight: 700; border: none; cursor: pointer; }
+.card-list-editor-add { background: rgb(37 99 235); color: white; }
+.card-list-editor-remove { background: rgb(254 226 226); color: rgb(185 28 28); }
