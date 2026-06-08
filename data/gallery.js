@@ -1,14 +1,5 @@
 export const galleryItems = [
   {
-    cat: 'studio',
-    src: '/gallery/studio/hatha-vinyasa-flow.jpg',
-    h: 280,
-    bg: 'linear-gradient(135deg,#1a2e1a,#2a4a28)',
-    label: 'Hatha Vinyasa Flow — Morning Class',
-    title: 'Hatha Vinyasa Flow — Morning Class',
-    catLabel: 'Studio Classes',
-  },
-  {
     cat: 'corporate',
     src: '/gallery/corporate/IMG_2068.JPG.jpeg',
     h: 200,
@@ -16,15 +7,6 @@ export const galleryItems = [
     label: 'Corporate Event',
     title: 'Corporate Event',
     catLabel: 'Corporate Events',
-  },
-  {
-    cat: 'healing',
-    src: '/gallery/healing/reiki-healing-circle.jpg',
-    h: 240,
-    bg: 'linear-gradient(135deg,#100815,#200a30)',
-    label: 'Reiki Group Healing Session',
-    title: 'Reiki Group Healing Session',
-    catLabel: 'Healing Sessions',
   },
   {
     cat: 'training',
@@ -63,15 +45,6 @@ export const galleryItems = [
     catLabel: 'Corporate Events',
   },
   {
-    cat: 'healing',
-    src: '/gallery/healing/sound-bowl-meditation.jpg',
-    h: 220,
-    bg: 'linear-gradient(135deg,#1a150a,#2e2514)',
-    label: 'Sound Bowl Meditation — Group Session',
-    title: 'Sound Bowl Meditation — Group Session',
-    catLabel: 'Healing Sessions',
-  },
-  {
     cat: 'outdoor',
     src: '/gallery/outdoor/pinkathon-deer-park.jpg',
     h: 280,
@@ -87,15 +60,6 @@ export const galleryItems = [
     bg: 'linear-gradient(135deg,#0a1a1a,#142e2e)',
     label: 'YTT 500 — Group Asana Practice',
     title: 'YTT 500 — Group Asana Practice',
-    catLabel: 'Teacher Training',
-  },
-  {
-    cat: 'training',
-    src: '/gallery/training/training3.JPG',
-    h: 240,
-    bg: 'linear-gradient(135deg,#1a1a0a,#2e2e14)',
-    label: 'Teacher Training — Group Session',
-    title: 'Teacher Training — Group Session',
     catLabel: 'Teacher Training',
   },
   {

@@ -19,15 +19,15 @@
   background: radial-gradient(circle, rgba(240,192,32,.15), transparent 70%);
 }
 .qcQ {
-  font-family: 'Cormorant Garamond', serif; font-size: 21px;
+  font-family: 'Cormorant Garamond', serif; font-size: 24px;
   font-style: italic; color: #fff; line-height: 1.75; position: relative; z-index: 1;
 }
 .qcBot {
   background: var(--warm); padding: 1.5rem 2.8rem;
   display: flex; justify-content: space-between; align-items: center;
 }
-.qcName { font-size: 14px; font-weight: 700; color: var(--black); }
-.qcSub { font-size: 11px; color: var(--muted); margin-top: 3px; }
+.qcName { font-size: 17px; font-weight: 700; color: var(--black); }
+.qcSub { font-size: 14px; color: var(--muted); margin-top: 3px; }
 .mediaBox { background: var(--warm); border-radius: 8px; padding: 1.5rem; }
 
 /* Timeline */
@@ -44,9 +44,9 @@
   background: var(--orange); box-shadow: 0 0 0 2px var(--orange);
   display: block;
 }
-.tlYear { font-size: 11px; letter-spacing: 2px; color: var(--orange); font-weight: 700; text-transform: uppercase; margin-bottom: 4px; }
-.tlTitle { font-family: 'Cormorant Garamond', serif; font-size: 20px; font-weight: 500; color: var(--black); margin-bottom: 6px; }
-.tlBody { font-size: 14px; color: var(--muted); line-height: 1.8; font-weight: 300; }
+.tlYear { font-size: 14px; letter-spacing: 2px; color: var(--orange); font-weight: 700; text-transform: uppercase; margin-bottom: 4px; }
+.tlTitle { font-family: 'Cormorant Garamond', serif; font-size: 23px; font-weight: 500; color: var(--black); margin-bottom: 6px; }
+.tlBody { font-size: 17px; color: var(--muted); line-height: 1.8; font-weight: 300; }
 
 /* Collab */
 .collabGrid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1rem; margin-top: 3rem; }
@@ -55,8 +55,8 @@
   text-align: center; transition: all .3s;
 }
 .collabCard:hover { transform: translateY(-3px); box-shadow: 0 10px 30px rgba(0,0,0,.08); }
-.collabName { font-size: 13px; font-weight: 700; color: var(--black); }
-.collabType { font-size: 11px; color: var(--muted); margin-top: 4px; letter-spacing: 1px; text-transform: uppercase; }
+.collabName { font-size: 16px; font-weight: 700; color: var(--black); }
+.collabType { font-size: 14px; color: var(--muted); margin-top: 4px; letter-spacing: 1px; text-transform: uppercase; }
 
 /* Responsive */
 @media (max-width: 900px) {

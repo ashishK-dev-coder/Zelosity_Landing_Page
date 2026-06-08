@@ -25,9 +25,9 @@
   padding: 1rem; background: rgba(255,255,255,.06);
   border-radius: 8px; border: 1px solid rgba(255,255,255,.1);
 }
-.hmIco { font-size: 20px; min-width: 34px; text-align: center; }
-.hmName { font-size: 14px; color: #fff; font-weight: 600; }
-.hmDesc { font-size: 12px; color: rgba(255,255,255,.5); margin-top: 2px; }
+.hmIco { font-size: 23px; min-width: 34px; text-align: center; }
+.hmName { font-size: 17px; color: #fff; font-weight: 600; }
+.hmDesc { font-size: 15px; color: rgba(255,255,255,.5); margin-top: 2px; }
 
 /* Heal Cards */
 .healGrid {
@@ -45,14 +45,14 @@
 .healCard:nth-child(3)::before { background: linear-gradient(90deg, var(--red), var(--purple)); }
 .healCard:nth-child(4)::before { background: linear-gradient(90deg, var(--purple), var(--purple-lt)); }
 .healCard:hover { transform: translateY(-5px); box-shadow: 0 18px 44px rgba(0,0,0,.12); }
-.healIcon { font-size: 36px; margin-bottom: 1.2rem; }
-.healName { font-family: 'Cormorant Garamond', serif; font-size: 26px; font-weight: 500; color: var(--black); margin-bottom: .8rem; }
-.healDesc { font-size: 14px; color: var(--muted); line-height: 1.9; font-weight: 300; }
+.healIcon { font-size: 38px; margin-bottom: 1.2rem; }
+.healName { font-family: 'Cormorant Garamond', serif; font-size: 28px; font-weight: 500; color: var(--black); margin-bottom: .8rem; }
+.healDesc { font-size: 17px; color: var(--muted); line-height: 1.9; font-weight: 300; }
 .healBens { list-style: none; margin-top: 1.2rem; display: flex; flex-direction: column; gap: .5rem; }
 .healBens li {
-  font-size: 13px; color: var(--muted); display: flex; gap: .6rem; font-weight: 300;
+  font-size: 16px; color: var(--muted); display: flex; gap: .6rem; font-weight: 300;
 }
-.healBens li::before { content: '✦'; color: var(--orange); font-size: 10px; margin-top: 3px; flex-shrink: 0; }
+.healBens li::before { content: '✦'; color: var(--orange); font-size: 13px; margin-top: 3px; flex-shrink: 0; }
 
 /* Reiki */
 .reikiSec { background: linear-gradient(135deg, #100815, #111); padding: 6rem 4.5rem; }
@@ -73,8 +73,8 @@
 .rl:nth-child(2)::before { background: var(--orange); }
 .rl:nth-child(3)::before { background: var(--red); }
 .rl:nth-child(4)::before { background: var(--purple); }
-.rlT { font-size: 14px; color: #fff; font-weight: 700; margin-bottom: 4px; }
-.rlD { font-size: 13px; color: rgba(255,255,255,.5); line-height: 1.7; }
+.rlT { font-size: 17px; color: #fff; font-weight: 700; margin-bottom: 4px; }
+.rlD { font-size: 16px; color: rgba(255,255,255,.5); line-height: 1.7; }
 
 @media (max-width: 900px) {
   .healIntro { grid-template-columns: 1fr; gap: 2rem; }

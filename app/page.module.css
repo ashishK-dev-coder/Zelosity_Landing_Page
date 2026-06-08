@@ -81,7 +81,7 @@
 
 .hEye {
   display: flex; align-items: center; gap: 14px;
-  font-size: 10px; letter-spacing: 5px; text-transform: uppercase;
+  font-size: 13px; letter-spacing: 5px; text-transform: uppercase;
   color: #F0C020; font-weight: 700; margin-bottom: 1.6rem;
 }
 .hEye::before {
@@ -89,12 +89,12 @@
 }
 .heroH1 {
   font-family: 'Cormorant Garamond', serif;
-  font-size: 64px; font-weight: 300; line-height: 1.06;
+  font-size: 66px; font-weight: 300; line-height: 1.06;
   color: #fff; margin-bottom: 1.8rem;
 }
 .heroH1 em { font-style: italic; }
 .heroSub {
-  font-size: 15px; color: rgba(255,255,255,.62);
+  font-size: 18px; color: rgba(255,255,255,.62);
   line-height: 2; max-width: 430px; margin-bottom: 2.8rem; font-weight: 300;
 }
 .heroBtns { display: flex; gap: 1rem; flex-wrap: wrap; }
@@ -104,10 +104,10 @@
   flex-wrap: wrap;
 }
 .hmi label {
-  display: block; font-size: 10px; letter-spacing: 2px;
+  display: block; font-size: 13px; letter-spacing: 2px;
   text-transform: uppercase; color: rgba(255,255,255,.4); margin-bottom: 4px;
 }
-.hmi span { font-size: 13px; color: rgba(255,255,255,.85); font-weight: 500; }
+.hmi span { font-size: 16px; color: rgba(255,255,255,.85); font-weight: 500; }
 
 /* HERO VISUAL */
 .heroVisual {
@@ -160,11 +160,11 @@
 .hfTop { top: 40px; right: -10px; }
 .hfBot { bottom: 50px; left: -15px; }
 .hfTag {
-  font-size: 9px; letter-spacing: 2px; text-transform: uppercase;
+  font-size: 12px; letter-spacing: 2px; text-transform: uppercase;
   color: var(--muted); margin-bottom: 4px; font-weight: 700;
   display: flex; align-items: center; gap: 4px;
 }
-.hfVal { font-size: 14px; font-weight: 700; color: var(--black); }
+.hfVal { font-size: 17px; font-weight: 700; color: var(--black); }
 .hfDot {
   display: inline-block; width: 8px; height: 8px; border-radius: 50%;
   background: linear-gradient(135deg, var(--orange), var(--red));
@@ -195,13 +195,13 @@
 .stat:hover::after { transform: scaleX(1); }
 .statN {
   font-family: 'Cormorant Garamond', serif;
-  font-size: 50px; font-weight: 300; line-height: 1; margin-bottom: 6px;
+  font-size: 52px; font-weight: 300; line-height: 1; margin-bottom: 6px;
 }
 .stat:nth-child(1) .statN { color: var(--gold-dk); }
 .stat:nth-child(2) .statN { color: var(--orange); }
 .stat:nth-child(3) .statN { color: var(--red); }
 .stat:nth-child(4) .statN { color: var(--purple); }
-.statL { font-size: 10px; letter-spacing: 2.5px; text-transform: uppercase; color: var(--muted); font-weight: 600; }
+.statL { font-size: 13px; letter-spacing: 2.5px; text-transform: uppercase; color: var(--muted); font-weight: 600; }
 
 /* PILLARS */
 .pillarsSection { background: var(--warm); }
@@ -215,12 +215,12 @@
   text-decoration: none; display: block;
 }
 .pillarCard:hover { transform: translateY(-5px); box-shadow: 0 16px 40px rgba(0,0,0,.1); }
-.pillarIcon { font-size: 28px; margin-bottom: 1rem; }
+.pillarIcon { font-size: 30px; margin-bottom: 1rem; }
 .pillarName {
-  font-family: 'Cormorant Garamond', serif; font-size: 22px;
+  font-family: 'Cormorant Garamond', serif; font-size: 25px;
   font-weight: 500; color: var(--black); margin-bottom: .6rem;
 }
-.pillarDesc { font-size: 13px; color: var(--muted); line-height: 1.75; font-weight: 300; }
+.pillarDesc { font-size: 16px; color: var(--muted); line-height: 1.75; font-weight: 300; }
 
 /* ABOUT TEASER */
 .aboutTeaser {
@@ -236,9 +236,9 @@
 }
 .quoteText {
   font-family: 'Cormorant Garamond', serif;
-  font-size: 20px; font-style: italic; color: #fff; line-height: 1.75; margin-bottom: 1.5rem;
+  font-size: 23px; font-style: italic; color: #fff; line-height: 1.75; margin-bottom: 1.5rem;
 }
-.quoteAuthor { font-size: 13px; color: rgba(255,255,255,.5); }
+.quoteAuthor { font-size: 16px; color: rgba(255,255,255,.5); }
 .quoteTags { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 1.5rem; }
 
 /* TESTIMONIAL */
@@ -248,27 +248,27 @@
 }
 .testiDark::before {
   content: '"'; position: absolute; top: -60px; left: 50%; transform: translateX(-50%);
-  font-family: 'Cormorant Garamond', serif; font-size: 360px; font-weight: 300;
+  font-family: 'Cormorant Garamond', serif; font-size: 362px; font-weight: 300;
   background: linear-gradient(90deg, var(--orange), var(--red), var(--purple));
   -webkit-background-clip: text; -webkit-text-fill-color: transparent;
   opacity: .06; line-height: 1;
 }
 .testiQ {
-  font-family: 'Cormorant Garamond', serif; font-size: 30px; font-style: italic;
+  font-family: 'Cormorant Garamond', serif; font-size: 32px; font-style: italic;
   font-weight: 300; color: #fff; max-width: 720px; margin: 0 auto 1.5rem;
   line-height: 1.65; position: relative; z-index: 1;
 }
 .testiA {
-  font-size: 11px; color: rgba(255,255,255,.45);
+  font-size: 14px; color: rgba(255,255,255,.45);
   letter-spacing: 3px; text-transform: uppercase; font-weight: 600;
 }
 
 /* BRANDS */
 .brands { background: #fff; text-align: center; padding: 4rem 4.5rem; }
-.brandsLbl { font-size: 10px; letter-spacing: 4px; text-transform: uppercase; color: #ccc; margin-bottom: 2.5rem; font-weight: 600; }
+.brandsLbl { font-size: 13px; letter-spacing: 4px; text-transform: uppercase; color: #ccc; margin-bottom: 2.5rem; font-weight: 600; }
 .brandsFlex { display: flex; flex-wrap: wrap; gap: 10px; justify-content: center; }
 .bchip {
-  font-size: 11px; letter-spacing: .5px; font-weight: 700;
+  font-size: 14px; letter-spacing: .5px; font-weight: 700;
   padding: 8px 20px; border-radius: 40px; color: #fff; text-transform: uppercase;
 }
 .bchip:nth-child(4n+1) { background: var(--orange); }
@@ -283,7 +283,7 @@
   .hero { min-height: auto; }
   .heroTxt { padding: 4rem 1.25rem 2rem; display: block; }
   .heroHeadline { display: block; margin-bottom: 0; }
-  .heroH1 { font-size: 44px; margin-bottom: 1.8rem; }
+  .heroH1 { font-size: 46px; margin-bottom: 1.8rem; }
   .heroVisual { display: none; }
   .statsBar { grid-template-columns: repeat(2, 1fr); }
   .stat { border-right: none; border-bottom: 1px solid rgba(0,0,0,.06); }
@@ -291,14 +291,14 @@
   .pillars3 { grid-template-columns: 1fr; }
   .aboutTeaser { grid-template-columns: 1fr; gap: 2rem; }
   .testiDark { padding: 3rem 1.25rem; }
-  .testiQ { font-size: 22px; }
+  .testiQ { font-size: 25px; }
   .brands { padding: 3rem 1.25rem; }
 }
 @media (max-width: 480px) {
-  .heroH1 { font-size: 36px; }
-  .heroSub { font-size: 14px; }
+  .heroH1 { font-size: 38px; }
+  .heroSub { font-size: 17px; }
   .heroMini { gap: 1.5rem; }
   .statsBar { grid-template-columns: repeat(2, 1fr); }
-  .statN { font-size: 36px; }
-  .testiQ { font-size: 18px; }
+  .statN { font-size: 38px; }
+  .testiQ { font-size: 21px; }
 }

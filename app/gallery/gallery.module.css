@@ -11,20 +11,20 @@
 .gsItem:last-child { border-right: none; }
 .gsN {
   font-family: 'Cormorant Garamond', serif;
-  font-size: 44px; font-weight: 300; line-height: 1; margin-bottom: 6px;
+  font-size: 46px; font-weight: 300; line-height: 1; margin-bottom: 6px;
 }
 .gsItem:nth-child(1) .gsN { color: var(--gold); }
 .gsItem:nth-child(2) .gsN { color: var(--orange); }
 .gsItem:nth-child(3) .gsN { color: var(--red); }
 .gsItem:nth-child(4) .gsN { color: var(--purple-lt); }
-.gsL { font-size: 10px; letter-spacing: 2px; text-transform: uppercase; color: rgba(255,255,255,.5); font-weight: 600; }
+.gsL { font-size: 13px; letter-spacing: 2px; text-transform: uppercase; color: rgba(255,255,255,.5); font-weight: 600; }
 
 /* Filters */
 .filters { display: flex; gap: .8rem; flex-wrap: wrap; margin-bottom: 3rem; }
 .filterBtn {
   padding: 9px 22px; border-radius: 40px; border: 1.5px solid #ddd;
   background: #fff; font-family: 'Outfit', sans-serif;
-  font-size: 12px; font-weight: 700; letter-spacing: 1px;
+  font-size: 15px; font-weight: 700; letter-spacing: 1px;
   text-transform: uppercase; color: var(--muted); cursor: pointer; transition: all .3s;
 }
 .filterBtn:hover, .filterActive {
@@ -59,13 +59,13 @@
   opacity: 0; transition: opacity .3s; border-radius: 10px;
 }
 .gOverlay span {
-  font-size: 12px; font-weight: 700; letter-spacing: 2px;
+  font-size: 15px; font-weight: 700; letter-spacing: 2px;
   text-transform: uppercase; color: #fff;
   border: 1.5px solid rgba(255,255,255,.7); padding: 8px 18px; border-radius: 3px;
 }
 .gcardLabel {
   position: absolute; bottom: 14px; left: 14px; right: 14px;
-  font-size: 12px; font-weight: 700; color: #fff;
+  font-size: 15px; font-weight: 700; color: #fff;
   letter-spacing: .5px; text-shadow: 0 1px 4px rgba(0,0,0,.5);
 }
 
@@ -82,7 +82,7 @@
 .lbClose {
   position: absolute; top: -44px; right: 0;
   background: none; border: none; color: #fff;
-  font-size: 36px; cursor: pointer; opacity: .7; line-height: 1;
+  font-size: 38px; cursor: pointer; opacity: .7; line-height: 1;
 }
 .lbClose:hover { opacity: 1; }
 .lbImgWrap {
@@ -96,8 +96,8 @@
   object-fit: contain;
   object-position: center;
 }
-.lbCap { margin-top: 1rem; font-size: 15px; color: rgba(255,255,255,.85); letter-spacing: 1px; font-weight: 500; }
-.lbCat { font-size: 11px; color: rgba(255,255,255,.4); letter-spacing: 2px; text-transform: uppercase; margin-top: 4px; }
+.lbCap { margin-top: 1rem; font-size: 18px; color: rgba(255,255,255,.85); letter-spacing: 1px; font-weight: 500; }
+.lbCat { font-size: 14px; color: rgba(255,255,255,.4); letter-spacing: 2px; text-transform: uppercase; margin-top: 4px; }
 
 @media (max-width: 900px) {
   .galleryStats { grid-template-columns: repeat(2, 1fr); padding: 3rem 1.25rem; }

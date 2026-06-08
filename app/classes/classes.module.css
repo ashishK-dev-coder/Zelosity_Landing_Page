@@ -17,12 +17,12 @@
 .classCard:nth-child(4) .ccTop::before { background: linear-gradient(90deg, var(--purple), var(--purple-lt)); }
 .classCard:nth-child(5) .ccTop::before { background: linear-gradient(90deg, var(--gold-dk), var(--gold)); }
 .classCard:nth-child(6) .ccTop::before { background: linear-gradient(90deg, var(--orange), var(--gold)); }
-.ccIcon { font-size: 36px; margin-bottom: 1rem; }
-.ccName { font-family: 'Cormorant Garamond', serif; font-size: 26px; font-weight: 500; color: var(--black); margin-bottom: .8rem; }
-.ccDesc { font-size: 14px; color: var(--muted); line-height: 1.85; font-weight: 300; }
+.ccIcon { font-size: 38px; margin-bottom: 1rem; }
+.ccName { font-family: 'Cormorant Garamond', serif; font-size: 28px; font-weight: 500; color: var(--black); margin-bottom: .8rem; }
+.ccDesc { font-size: 17px; color: var(--muted); line-height: 1.85; font-weight: 300; }
 .ccTags { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 1.2rem; }
 .ctag {
-  font-size: 10px; font-weight: 700; letter-spacing: 1px;
+  font-size: 13px; font-weight: 700; letter-spacing: 1px;
   text-transform: uppercase; padding: 4px 12px; border-radius: 40px;
   background: var(--warm); color: var(--muted);
 }
@@ -31,11 +31,11 @@
   border-top: 1px solid rgba(0,0,0,.06);
   display: flex; justify-content: space-between; align-items: center;
 }
-.ccLevel { font-size: 11px; letter-spacing: 1.5px; text-transform: uppercase; font-weight: 700; }
+.ccLevel { font-size: 14px; letter-spacing: 1.5px; text-transform: uppercase; font-weight: 700; }
 .all { color: var(--orange); }
 .inter { color: var(--red); }
 .adv { color: var(--purple); }
-.ccDur { font-size: 12px; color: var(--muted); }
+.ccDur { font-size: 15px; color: var(--muted); }
 
 /* Schedule */
 .schDark {
@@ -50,10 +50,10 @@
   background: rgba(255,255,255,.06); border: 1px solid rgba(255,255,255,.1);
   border-radius: 8px; padding: 1.5rem;
 }
-.schDay { font-size: 10px; letter-spacing: 3px; text-transform: uppercase; color: var(--gold); font-weight: 700; margin-bottom: .8rem; }
-.schCls { font-size: 14px; color: #fff; font-weight: 600; margin-bottom: 3px; }
+.schDay { font-size: 13px; letter-spacing: 3px; text-transform: uppercase; color: var(--gold); font-weight: 700; margin-bottom: .8rem; }
+.schCls { font-size: 17px; color: #fff; font-weight: 600; margin-bottom: 3px; }
 .schSep { height: 1px; background: rgba(255,255,255,.07); margin: .8rem 0; }
-.schTime { font-size: 12px; color: rgba(255,255,255,.5); }
+.schTime { font-size: 15px; color: rgba(255,255,255,.5); }
 
 /* Corporate */
 .corp2col {
@@ -63,12 +63,12 @@
 .corpPts { list-style: none; display: flex; flex-direction: column; gap: 1.2rem; }
 .corpPts li {
   display: flex; gap: 1rem; align-items: flex-start;
-  font-size: 14px; color: var(--muted); line-height: 1.75; font-weight: 300;
+  font-size: 17px; color: var(--muted); line-height: 1.75; font-weight: 300;
 }
 .cpIco {
   width: 34px; height: 34px; border-radius: 50%;
   display: flex; align-items: center; justify-content: center;
-  font-size: 14px; flex-shrink: 0;
+  font-size: 17px; flex-shrink: 0;
 }
 .cpIco.o { background: rgba(232,120,32,.12); }
 .cpIco.r { background: rgba(217,64,64,.1); }
@@ -79,9 +79,9 @@
 }
 .corpCtaH {
   font-family: 'Cormorant Garamond', serif;
-  font-size: 26px; color: #fff; margin-bottom: 1rem; font-weight: 300;
+  font-size: 28px; color: #fff; margin-bottom: 1rem; font-weight: 300;
 }
-.corpCtaB { font-size: 13px; color: rgba(255,255,255,.6); margin-bottom: 1.5rem; line-height: 1.7; }
+.corpCtaB { font-size: 16px; color: rgba(255,255,255,.6); margin-bottom: 1.5rem; line-height: 1.7; }
 
 @media (max-width: 900px) {
   .classesGrid { grid-template-columns: 1fr; }

@@ -183,12 +183,18 @@ export default function RetreatsPage() {
         <h2 className="sec-h" dangerouslySetInnerHTML={{ __html: content.gallery.heading }}></h2>
         <div className="retreats-gallery-grid">
           {content.gallery.images.map((g, i) => (
-            <div key={i} className="retreats-gallery-card" style={{ background: g.bg }}>
-              <div style={{ textAlign: 'center', padding: '2rem' }}>
-                <div style={{ fontSize: '40px', marginBottom: '.8rem' }}>{g.icon}</div>
-                <div style={{ fontSize: '13px', color: 'rgba(255,255,255,.7)', fontWeight: 600 }}>{g.title}</div>
-                <div style={{ fontSize: '12px', color: 'rgba(255,255,255,.4)', marginTop: '4px' }}>{g.sub}</div>
-              </div>
+            <div key={i} className="retreats-gallery-card" style={{ background: g.bg || '#fff' }}>
+              {g.src ? (
+                <div style={{ width: '100%', height: '100%', padding: '8px', boxSizing: 'border-box' }}>
+                  <img src={g.src} alt="Retreat moment" style={{ width: '100%', height: '100%', objectFit: 'cover', borderRadius: '4px' }} />
+                </div>
+              ) : (
+                <div style={{ textAlign: 'center', padding: '2rem' }}>
+                  <div style={{ fontSize: '42px', marginBottom: '.8rem' }}>{g.icon}</div>
+                  <div style={{ fontSize: '16px', color: 'rgba(255,255,255,.7)', fontWeight: 600 }}>{g.title}</div>
+                  <div style={{ fontSize: '15px', color: 'rgba(255,255,255,.4)', marginTop: '4px' }}>{g.sub}</div>
+                </div>
+              )}
             </div>
           ))}
         </div>

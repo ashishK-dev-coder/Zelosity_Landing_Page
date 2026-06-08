@@ -59,7 +59,7 @@ body {
   padding: 6rem 4.5rem;
 }
 .sec-label {
-  font-size: 10px;
+  font-size: 13px;
   letter-spacing: 5px;
   text-transform: uppercase;
   font-weight: 700;
@@ -71,7 +71,7 @@ body {
 .sec-label.g { color: var(--gold-dk); }
 .sec-h {
   font-family: 'Cormorant Garamond', serif;
-  font-size: 44px;
+  font-size: 46px;
   font-weight: 300;
   color: var(--black);
   line-height: 1.15;
@@ -79,7 +79,7 @@ body {
 }
 .sec-h em { font-style: italic; }
 .sec-body {
-  font-size: 15px;
+  font-size: 18px;
   color: var(--muted);
   line-height: 1.95;
   font-weight: 300;
@@ -112,7 +112,7 @@ body {
 }
 .page-hero-inner { position: relative; z-index: 1; }
 .ph-label {
-  font-size: 10px;
+  font-size: 13px;
   letter-spacing: 5px;
   text-transform: uppercase;
   color: var(--gold);
@@ -130,14 +130,14 @@ body {
 }
 .page-hero h1 {
   font-family: 'Cormorant Garamond', serif;
-  font-size: 54px;
+  font-size: 56px;
   font-weight: 300;
   color: #fff;
   line-height: 1.1;
   margin-bottom: 1rem;
 }
 .page-hero-sub {
-  font-size: 16px;
+  font-size: 19px;
   color: rgba(255,255,255,.6);
   max-width: 600px;
   font-weight: 300;
@@ -152,7 +152,7 @@ body {
   color: #fff; border: none;
   padding: 14px 30px; border-radius: 4px;
   font-family: 'Outfit', sans-serif;
-  font-size: 11px; letter-spacing: 2px;
+  font-size: 14px; letter-spacing: 2px;
   text-transform: uppercase; font-weight: 700;
   cursor: pointer;
   box-shadow: 0 6px 22px rgba(217,64,64,.4);
@@ -166,7 +166,7 @@ body {
   color: #1a1a1a; border: none;
   padding: 14px 30px; border-radius: 4px;
   font-family: 'Outfit', sans-serif;
-  font-size: 11px; letter-spacing: 2px;
+  font-size: 14px; letter-spacing: 2px;
   text-transform: uppercase; font-weight: 800;
   cursor: pointer;
   box-shadow: 0 6px 22px rgba(240,192,32,.38);
@@ -180,7 +180,7 @@ body {
   border: 2px solid var(--orange);
   padding: 12px 28px; border-radius: 4px;
   font-family: 'Outfit', sans-serif;
-  font-size: 11px; letter-spacing: 2px;
+  font-size: 14px; letter-spacing: 2px;
   text-transform: uppercase; font-weight: 700;
   cursor: pointer; transition: all .3s;
   display: inline-block; text-decoration: none;
@@ -192,7 +192,7 @@ body {
   color: #fff; border: none;
   padding: 14px 30px; border-radius: 4px;
   font-family: 'Outfit', sans-serif;
-  font-size: 11px; letter-spacing: 2px;
+  font-size: 14px; letter-spacing: 2px;
   text-transform: uppercase; font-weight: 700;
   cursor: pointer;
   box-shadow: 0 6px 22px rgba(139,63,192,.35);
@@ -205,7 +205,7 @@ body {
    TAGS / BADGES
 =========================== */
 .qtag {
-  font-size: 10px; letter-spacing: 1.5px;
+  font-size: 13px; letter-spacing: 1.5px;
   text-transform: uppercase; font-weight: 700;
   padding: 6px 14px; border-radius: 40px;
 }
@@ -216,7 +216,7 @@ body {
 
 .badge {
   background: linear-gradient(135deg, var(--orange), var(--red));
-  color: #fff; font-size: 9px; letter-spacing: 2px;
+  color: #fff; font-size: 12px; letter-spacing: 2px;
   text-transform: uppercase; padding: 5px 12px;
   border-radius: 3px; font-weight: 700;
 }
@@ -235,23 +235,23 @@ body {
   gap: 1.5rem;
 }
 .f-brand {
-  font-weight: 800; font-size: 16px;
+  font-weight: 800; font-size: 19px;
   letter-spacing: 4px; color: #fff;
   text-transform: uppercase;
 }
 .f-sub {
-  font-size: 11px; color: rgba(255,255,255,.3);
+  font-size: 14px; color: rgba(255,255,255,.3);
   letter-spacing: 1px; margin-top: 4px;
 }
 .f-links { display: flex; gap: 1.5rem; flex-wrap: wrap; }
 .f-links a {
-  font-size: 11px; color: rgba(255,255,255,.4);
+  font-size: 14px; color: rgba(255,255,255,.4);
   text-decoration: none; letter-spacing: 1.5px;
   text-transform: uppercase; font-weight: 600;
   cursor: pointer; transition: color .2s;
 }
 .f-links a:hover { color: var(--gold); }
-.f-copy { font-size: 11px; color: rgba(255,255,255,.25); }
+.f-copy { font-size: 14px; color: rgba(255,255,255,.25); }
 
 /* ===========================
    ANIMATIONS
@@ -274,10 +274,10 @@ body {
 =========================== */
 @media (max-width: 768px) {
   .sec { padding: 3.5rem 1.25rem; }
-  .sec-h { font-size: 32px; }
+  .sec-h { font-size: 34px; }
   .page-hero { padding: 3rem 1.25rem 2.5rem; }
-  .page-hero h1 { font-size: 36px; }
-  .page-hero-sub { font-size: 14px; }
+  .page-hero h1 { font-size: 38px; }
+  .page-hero-sub { font-size: 17px; }
   .site-footer {
     padding: 2.5rem 1.25rem;
     flex-direction: column;
@@ -287,11 +287,11 @@ body {
   .f-links { gap: 1rem; }
 }
 @media (max-width: 480px) {
-  .sec-h { font-size: 28px; }
-  .page-hero h1 { font-size: 30px; }
+  .sec-h { font-size: 30px; }
+  .page-hero h1 { font-size: 32px; }
   .btn-fire, .btn-gold, .btn-outline, .btn-purple {
     padding: 12px 22px;
-    font-size: 10px;
+    font-size: 13px;
   }
 }
 
@@ -312,13 +312,13 @@ body {
 .stat:last-child { border-right: none; }
 .stat-n {
   font-family: 'Cormorant Garamond', serif;
-  font-size: 50px;
+  font-size: 52px;
   font-weight: 300;
   line-height: 1;
   margin-bottom: 6px;
 }
 .stat-l {
-  font-size: 10px;
+  font-size: 13px;
   letter-spacing: 2.5px;
   text-transform: uppercase;
   color: var(--muted);
@@ -362,14 +362,14 @@ body {
   padding: 1.2rem;
 }
 .mttp-info-label {
-  font-size: 11px;
+  font-size: 14px;
   letter-spacing: 2px;
   text-transform: uppercase;
   font-weight: 700;
   margin-bottom: 4px;
 }
 .mttp-info-val {
-  font-size: 14px;
+  font-size: 17px;
   font-weight: 600;
   color: var(--black);
 }
@@ -418,7 +418,7 @@ body {
 }
 .prog-dark .sec-h { color: #fff; }
 .pd-body {
-  font-size: 15px;
+  font-size: 18px;
   color: rgba(255,255,255,.6);
   line-height: 2;
   font-weight: 300;
@@ -437,14 +437,14 @@ body {
   padding: 1.2rem;
 }
 .pd-det-l {
-  font-size: 9px;
+  font-size: 12px;
   letter-spacing: 2.5px;
   text-transform: uppercase;
   color: var(--gold);
   margin-bottom: 5px;
   font-weight: 700;
 }
-.pd-det-v { font-size: 14px; color: #fff; font-weight: 600; }
+.pd-det-v { font-size: 17px; color: #fff; font-weight: 600; }
 
 .cur-list { list-style: none; position: relative; z-index: 1; }
 .cur-item {
@@ -457,7 +457,7 @@ body {
 .cur-item:last-child { border-bottom: none; }
 .cur-n {
   font-family: 'Cormorant Garamond', serif;
-  font-size: 32px;
+  font-size: 34px;
   font-weight: 300;
   line-height: 1;
   min-width: 38px;
@@ -467,8 +467,8 @@ body {
 .cur-item:nth-child(3) .cur-n { color: var(--red); }
 .cur-item:nth-child(4) .cur-n { color: var(--purple-lt); }
 .cur-item:nth-child(5) .cur-n { color: var(--purple); }
-.cur-s { display: block; font-size: 14px; color: #fff; font-weight: 600; margin-bottom: 3px; }
-.cur-sub { font-size: 13px; color: rgba(255,255,255,.5); font-weight: 300; }
+.cur-s { display: block; font-size: 17px; color: #fff; font-weight: 600; margin-bottom: 3px; }
+.cur-sub { font-size: 16px; color: rgba(255,255,255,.5); font-weight: 300; }
 
 /* who-grid */
 .who-grid {
@@ -486,9 +486,9 @@ body {
   box-shadow: 0 4px 14px rgba(0,0,0,.06);
 }
 .who-card:hover { transform: translateY(-4px); box-shadow: 0 12px 30px rgba(0,0,0,.1); }
-.who-icon { font-size: 34px; margin-bottom: 1rem; }
-.who-title { font-size: 15px; font-weight: 700; color: var(--black); margin-bottom: .5rem; }
-.who-desc { font-size: 13px; color: var(--muted); line-height: 1.7; }
+.who-icon { font-size: 36px; margin-bottom: 1rem; }
+.who-title { font-size: 18px; font-weight: 700; color: var(--black); margin-bottom: .5rem; }
+.who-desc { font-size: 16px; color: var(--muted); line-height: 1.7; }
 
 /* steps */
 .steps-dark {
@@ -511,12 +511,12 @@ body {
 }
 .step-n {
   font-family: 'Cormorant Garamond', serif;
-  font-size: 52px;
+  font-size: 54px;
   font-weight: 300;
   line-height: 1;
 }
-.step-t { font-size: 14px; color: #fff; font-weight: 600; margin: .5rem 0 4px; }
-.step-d { font-size: 13px; color: rgba(255,255,255,.5); }
+.step-t { font-size: 17px; color: #fff; font-weight: 600; margin: .5rem 0 4px; }
+.step-d { font-size: 16px; color: rgba(255,255,255,.5); }
 
 /* ===========================
    RETREATS PAGE
@@ -554,7 +554,7 @@ body {
   display: flex;
   align-items: center;
   gap: 12px;
-  font-size: 10px;
+  font-size: 13px;
   letter-spacing: 5px;
   text-transform: uppercase;
   color: var(--gold);
@@ -564,14 +564,14 @@ body {
 .retreats-hero-line { display: block; width: 28px; height: 1.5px; background: var(--gold); flex-shrink: 0; }
 .retreats-hero-h1 {
   font-family: 'Cormorant Garamond', serif;
-  font-size: 62px;
+  font-size: 64px;
   font-weight: 300;
   line-height: 1.06;
   color: #fff;
   margin-bottom: 1.6rem;
 }
 .retreats-hero-sub {
-  font-size: 15px;
+  font-size: 18px;
   color: rgba(255,255,255,.62);
   line-height: 2;
   max-width: 440px;
@@ -587,13 +587,13 @@ body {
   border-top: 1px solid rgba(255,255,255,.1);
 }
 .retreats-meta-label {
-  font-size: 10px;
+  font-size: 13px;
   letter-spacing: 2px;
   text-transform: uppercase;
   color: rgba(255,255,255,.4);
   margin-bottom: 4px;
 }
-.retreats-meta-val { font-size: 13px; color: rgba(255,255,255,.85); font-weight: 500; }
+.retreats-meta-val { font-size: 16px; color: rgba(255,255,255,.85); font-weight: 500; }
 
 .retreats-pills-box {
   background: rgba(255,255,255,.06);
@@ -603,7 +603,7 @@ body {
   backdrop-filter: blur(8px);
 }
 .retreats-pills-title {
-  font-size: 11px;
+  font-size: 14px;
   letter-spacing: 2px;
   text-transform: uppercase;
   color: var(--gold);
@@ -613,7 +613,7 @@ body {
 .retreats-pill {
   background: rgba(240,192,32,.15);
   color: var(--gold);
-  font-size: 11px;
+  font-size: 14px;
   font-weight: 700;
   padding: 4px 12px;
   border-radius: 40px;
@@ -633,7 +633,7 @@ body {
   text-align: center;
 }
 .retreats-stat-label {
-  font-size: 10px;
+  font-size: 13px;
   letter-spacing: 2px;
   text-transform: uppercase;
   color: rgba(255,255,255,.5);
@@ -655,7 +655,7 @@ body {
   margin-top: 1.5rem;
 }
 .retreats-travel-title {
-  font-size: 11px;
+  font-size: 14px;
   letter-spacing: 3px;
   text-transform: uppercase;
   color: var(--gold-dk);
@@ -679,13 +679,13 @@ body {
   border-radius: 8px;
 }
 .retreats-price-label {
-  font-size: 10px;
+  font-size: 13px;
   letter-spacing: 2px;
   text-transform: uppercase;
   color: rgba(255,255,255,.5);
   margin-bottom: .4rem;
 }
-.retreats-price-sub { font-size: 10px; color: rgba(255,255,255,.4); margin-top: 3px; }
+.retreats-price-sub { font-size: 13px; color: rgba(255,255,255,.4); margin-top: 3px; }
 
 .retreats-itinerary {
   display: flex;
@@ -774,7 +774,7 @@ body {
   border: 1px solid rgba(240,192,32,.3);
   border-radius: 40px;
   padding: 8px 20px;
-  font-size: 11px;
+  font-size: 14px;
   letter-spacing: 3px;
   text-transform: uppercase;
   color: var(--gold);
@@ -792,13 +792,13 @@ body {
   margin-bottom: 2.5rem;
 }
 .retreats-cta-detail-label {
-  font-size: 10px;
+  font-size: 13px;
   letter-spacing: 2px;
   text-transform: uppercase;
   color: rgba(255,255,255,.45);
   margin-bottom: 4px;
 }
-.retreats-cta-detail-val { font-size: 15px; color: #fff; font-weight: 600; }
+.retreats-cta-detail-val { font-size: 18px; color: #fff; font-weight: 600; }
 
 /* ===========================
    MTTP + RETREATS RESPONSIVE
@@ -837,7 +837,7 @@ body {
     padding: 4rem 2rem;
     min-height: auto;
   }
-  .retreats-hero-h1 { font-size: 48px; }
+  .retreats-hero-h1 { font-size: 50px; }
   .retreats-about-grid {
     grid-template-columns: 1fr;
     gap: 2.5rem;
@@ -891,8 +891,8 @@ body {
 
   /* RETREATS */
   .retreats-hero { padding: 3.5rem 1.25rem; gap: 2rem; }
-  .retreats-hero-h1 { font-size: 38px; }
-  .retreats-hero-sub { font-size: 14px; }
+  .retreats-hero-h1 { font-size: 40px; }
+  .retreats-hero-sub { font-size: 17px; }
   .retreats-hero-meta { gap: 1.5rem; }
   .retreats-stats-grid { grid-template-columns: 1fr 1fr; }
   .retreats-heal-grid { grid-template-columns: repeat(2, 1fr); }
@@ -905,7 +905,7 @@ body {
   .mttp-stats-bar { grid-template-columns: 1fr 1fr; }
   .mttp-info-grid { grid-template-columns: 1fr; }
   .mttp-benefits-grid { grid-template-columns: 1fr; }
-  .retreats-hero-h1 { font-size: 32px; }
+  .retreats-hero-h1 { font-size: 34px; }
   .retreats-heal-grid { grid-template-columns: repeat(2, 1fr); }
   .retreats-stats-grid { grid-template-columns: 1fr 1fr; }
 }

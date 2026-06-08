@@ -490,12 +490,12 @@
       "label": "Retreat Moments",
       "heading": "Glimpses from <em>Mukteshwar 2025</em>",
       "images": [
-        { "bg": "linear-gradient(135deg,#1a2e1a,#2a4a28)", "icon": "🧘", "title": "Morning Hatha Yoga", "sub": "Terrace at Dharohar Resort" },
-        { "bg": "linear-gradient(135deg,#1a150a,#2e2514)", "icon": "🎸", "title": "Live Acoustic Guitar", "sub": "Yoga with live music" },
-        { "bg": "linear-gradient(135deg,#100815,#200a30)", "icon": "🎵", "title": "Sound Bowl Healing", "sub": "Outdoor sunset session" },
-        { "bg": "linear-gradient(135deg,#141414,#1a0a1a)", "icon": "🏔️", "title": "Group Yoga — Mountain Views", "sub": "Dharohar Resort terrace" },
-        { "bg": "linear-gradient(135deg,#1a0808,#300a0a)", "icon": "🥳", "title": "Our Retreat Family", "sub": "Transformed & joyful" },
-        { "bg": "linear-gradient(135deg,#1a1000,#2a2000)", "icon": "🔥", "title": "Fire Ceremony", "sub": "Final evening — integration" }
+        { "src": "/retreats-mukteshwar/IMG_0486.JPG" },
+        { "src": "/retreats-mukteshwar/IMG_0488.JPG" },
+        { "src": "/retreats-mukteshwar/IMG_0494.JPG" },
+        { "src": "/retreats-mukteshwar/IMG_0506.JPG" },
+        { "src": "/retreats-mukteshwar/IMG_0535.JPG" },
+        { "src": "/retreats-mukteshwar/IMG_0538.JPG" }
       ]
     },
     "testimonials": {

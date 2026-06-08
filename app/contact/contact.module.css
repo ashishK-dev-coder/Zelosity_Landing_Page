@@ -4,26 +4,26 @@
   gap: 4rem;
 }
 .cBody {
-  font-size: 15px; color: var(--muted); line-height: 2;
+  font-size: 18px; color: var(--muted); line-height: 2;
   font-weight: 300; margin-bottom: 2rem;
 }
 .cRows { display: flex; flex-direction: column; gap: 1.2rem; margin-bottom: 2.5rem; }
 .cRow { display: flex; gap: 1rem; align-items: flex-start; }
 .cIco {
   width: 48px; height: 48px; border-radius: 50%; flex-shrink: 0;
-  display: flex; align-items: center; justify-content: center; font-size: 20px;
+  display: flex; align-items: center; justify-content: center; font-size: 23px;
 }
 .cIco.o { background: rgba(232,120,32,.12); }
 .cIco.r { background: rgba(217,64,64,.1); }
 .cIco.p { background: rgba(139,63,192,.1); }
 .cIco.g { background: rgba(240,192,32,.12); }
-.cInfo strong { display: block; font-size: 14px; font-weight: 700; color: var(--black); }
-.cInfo span { font-size: 13px; color: var(--muted); line-height: 1.7; }
+.cInfo strong { display: block; font-size: 17px; font-weight: 700; color: var(--black); }
+.cInfo span { font-size: 16px; color: var(--muted); line-height: 1.7; }
 .cSocial { display: flex; gap: 10px; flex-wrap: wrap; }
 .cSoc {
   display: flex; align-items: center; gap: 8px;
   padding: 10px 18px; border-radius: 6px; border: 1.5px solid;
-  font-size: 12px; font-weight: 700; letter-spacing: 1px;
+  font-size: 15px; font-weight: 700; letter-spacing: 1px;
   text-transform: uppercase; cursor: pointer; transition: all .3s; text-decoration: none;
 }
 .cSoc.ig { border-color: var(--orange); color: var(--orange); }
@@ -33,7 +33,7 @@
 
 /* Form */
 .formH {
-  font-family: 'Cormorant Garamond', serif; font-size: 32px;
+  font-family: 'Cormorant Garamond', serif; font-size: 34px;
   color: var(--black); margin-bottom: 1.8rem; font-weight: 300;
 }
 .fg2 {
@@ -41,12 +41,12 @@
 }
 .fg { margin-bottom: 1rem; }
 .fgLabel {
-  display: block; font-size: 11px; letter-spacing: 1.5px;
+  display: block; font-size: 14px; letter-spacing: 1.5px;
   text-transform: uppercase; color: var(--muted); font-weight: 700; margin-bottom: 6px;
 }
 .fgInput {
   width: 100%; border: 1.5px solid #e2e2de; border-radius: 5px;
-  padding: 13px 16px; font-size: 14px; font-family: 'Outfit', sans-serif;
+  padding: 13px 16px; font-size: 17px; font-family: 'Outfit', sans-serif;
   background: var(--warm); color: var(--txt); outline: none;
   transition: border .25s; resize: vertical;
 }
@@ -57,9 +57,9 @@
   background: var(--warm); border-radius: 12px; padding: 3rem;
   text-align: center; border: 1px solid rgba(232,120,32,.2);
 }
-.successIcon { font-size: 48px; margin-bottom: 1rem; }
-.successTitle { font-family: 'Cormorant Garamond', serif; font-size: 28px; font-weight: 300; color: var(--black); margin-bottom: .8rem; }
-.successDesc { font-size: 14px; color: var(--muted); line-height: 1.8; margin-bottom: 1.5rem; }
+.successIcon { font-size: 50px; margin-bottom: 1rem; }
+.successTitle { font-family: 'Cormorant Garamond', serif; font-size: 30px; font-weight: 300; color: var(--black); margin-bottom: .8rem; }
+.successDesc { font-size: 17px; color: var(--muted); line-height: 1.8; margin-bottom: 1.5rem; }
 
 /* Map */
 .mapBox {
@@ -74,9 +74,9 @@
     repeating-linear-gradient(90deg, rgba(255,255,255,.03) 0px, rgba(255,255,255,.03) 1px, transparent 1px, transparent 40px);
 }
 .mapInner { text-align: center; position: relative; z-index: 1; }
-.mapPin { font-size: 48px; margin-bottom: 1rem; }
-.mapAddr { font-size: 15px; color: rgba(255,255,255,.85); font-weight: 500; margin-bottom: .4rem; }
-.mapCity { font-size: 13px; color: rgba(255,255,255,.45); letter-spacing: 1px; margin-bottom: 1.5rem; }
+.mapPin { font-size: 50px; margin-bottom: 1rem; }
+.mapAddr { font-size: 18px; color: rgba(255,255,255,.85); font-weight: 500; margin-bottom: .4rem; }
+.mapCity { font-size: 16px; color: rgba(255,255,255,.45); letter-spacing: 1px; margin-bottom: 1.5rem; }
 
 /* FAQ */
 .faqList {
@@ -86,14 +86,14 @@
 .faqItem { border: 1.5px solid #eee; border-radius: 8px; overflow: hidden; transition: all .3s; }
 .faqOpen { border-color: var(--orange); }
 .faqQ {
-  padding: 1.2rem 1.5rem; font-size: 15px; font-weight: 600;
+  padding: 1.2rem 1.5rem; font-size: 18px; font-weight: 600;
   color: var(--black); cursor: pointer;
   display: flex; justify-content: space-between; align-items: center;
   user-select: none;
 }
 .faqQ:hover { background: var(--warm); }
 .faqIcon {
-  font-size: 22px; color: var(--orange);
+  font-size: 25px; color: var(--orange);
   transition: transform .3s; flex-shrink: 0; line-height: 1;
 }
 .faqOpen .faqIcon { transform: rotate(45deg); }
@@ -101,7 +101,7 @@
 .faqAOpen { max-height: 300px; }
 .faqAInner {
   padding: 0 1.5rem 1.2rem;
-  font-size: 14px; color: var(--muted); line-height: 1.8;
+  font-size: 17px; color: var(--muted); line-height: 1.8;
 }
 
 @media (max-width: 900px) {

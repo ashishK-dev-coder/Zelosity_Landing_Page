@@ -61,33 +61,6 @@ export default function Team() {
         </div>
       </section>
 
-      {/* TEAM GRID */}
-      <section className="sec" style={{ background: 'var(--warm)' }}>
-        <div className="sec-label o">{content.team.label}</div>
-        <h2 className="sec-h" dangerouslySetInnerHTML={{ __html: content.team.heading }}></h2>
-        <div className={styles.teamGrid}>
-          {content.team.members.map((m, i) => (
-            <div key={i} className={styles.teamCard}>
-              <div className={`${styles.tcAvatar} ${styles[m.bg]}`}>
-                <div className={styles.tcInitials}>{m.initials}</div>
-                <div className={styles.tcRoleTag}>
-                  <span className={styles.tcRoleName}>{m.name}</span>
-                  <span className={`${styles.tcRoleCert} ${styles[m.certC]}`}>{m.cert}</span>
-                </div>
-              </div>
-              <div className={styles.tcBody}>
-                <div className={styles.tcName}>{m.name}</div>
-                <div className={styles.tcTitle}>{m.title}</div>
-                <p className={styles.tcDesc}>{m.desc}</p>
-                <div className={styles.tcTags}>
-                  {m.tags.map((t, j) => <span key={j} className={styles.tcTag}>{t}</span>)}
-                </div>
-              </div>
-            </div>
-          ))}
-        </div>
-      </section>
-
       {/* VALUES */}
       <section className={styles.valuesStrip}>
         <div className="sec-label r" style={{ textAlign: 'center' }}>{content.values.label}</div>

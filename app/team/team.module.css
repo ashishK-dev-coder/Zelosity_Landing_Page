@@ -37,11 +37,11 @@
   border-radius: 8px; padding: 10px 16px;
   box-shadow: 0 8px 24px rgba(240,192,32,.4);
 }
-.fsBadgeVal { font-size: 20px; font-weight: 800; color: #1a1a1a; line-height: 1; }
-.fsBadgeLbl { font-size: 10px; letter-spacing: 1px; text-transform: uppercase; color: rgba(0,0,0,.6); font-weight: 700; }
+.fsBadgeVal { font-size: 23px; font-weight: 800; color: #1a1a1a; line-height: 1; }
+.fsBadgeLbl { font-size: 13px; letter-spacing: 1px; text-transform: uppercase; color: rgba(0,0,0,.6); font-weight: 700; }
 .fsContent { position: relative; z-index: 1; }
 .fsBody {
-  font-size: 15px; color: rgba(255,255,255,.65); line-height: 2;
+  font-size: 18px; color: rgba(255,255,255,.65); line-height: 2;
   font-weight: 300; margin-bottom: 2rem;
 }
 .fsCreds {
@@ -52,8 +52,8 @@
   background: rgba(255,255,255,.06); border: 1px solid rgba(255,255,255,.1);
   border-radius: 6px; padding: 1rem;
 }
-.fsCredVal { font-size: 13px; color: #fff; font-weight: 700; }
-.fsCredLbl { font-size: 10px; letter-spacing: 1.5px; text-transform: uppercase; color: rgba(255,255,255,.45); margin-top: 3px; }
+.fsCredVal { font-size: 16px; color: #fff; font-weight: 700; }
+.fsCredLbl { font-size: 13px; letter-spacing: 1.5px; text-transform: uppercase; color: rgba(255,255,255,.45); margin-top: 3px; }
 
 /* Team Grid */
 .teamGrid {
@@ -81,7 +81,7 @@
 .bg5::before { background: radial-gradient(circle at 60% 40%, var(--gold), transparent 60%); }
 .bg6::before { background: radial-gradient(circle at 60% 40%, var(--purple-lt), transparent 60%); }
 .tcInitials {
-  font-family: 'Cormorant Garamond', serif; font-size: 64px;
+  font-family: 'Cormorant Garamond', serif; font-size: 66px;
   font-weight: 300; color: rgba(255,255,255,.25); position: relative; z-index: 1;
 }
 .tcRoleTag {
@@ -90,9 +90,9 @@
   border-radius: 6px; padding: 8px 12px;
   display: flex; align-items: center; justify-content: space-between;
 }
-.tcRoleName { font-size: 12px; color: #fff; font-weight: 700; letter-spacing: .5px; }
+.tcRoleName { font-size: 15px; color: #fff; font-weight: 700; letter-spacing: .5px; }
 .tcRoleCert {
-  font-size: 10px; letter-spacing: 1px; text-transform: uppercase;
+  font-size: 13px; letter-spacing: 1px; text-transform: uppercase;
   font-weight: 700; padding: 3px 10px; border-radius: 40px;
 }
 .tcRoleCert.g { background: rgba(240,192,32,.25); color: var(--gold); }
@@ -101,14 +101,14 @@
 .tcRoleCert.p { background: rgba(139,63,192,.25); color: var(--purple-lt); }
 .tcBody { padding: 1.8rem; }
 .tcName {
-  font-family: 'Cormorant Garamond', serif; font-size: 22px;
+  font-family: 'Cormorant Garamond', serif; font-size: 25px;
   font-weight: 500; color: var(--black); margin-bottom: .3rem;
 }
-.tcTitle { font-size: 12px; letter-spacing: 1.5px; text-transform: uppercase; color: var(--orange); font-weight: 700; margin-bottom: .8rem; }
-.tcDesc { font-size: 13px; color: var(--muted); line-height: 1.8; font-weight: 300; }
+.tcTitle { font-size: 15px; letter-spacing: 1.5px; text-transform: uppercase; color: var(--orange); font-weight: 700; margin-bottom: .8rem; }
+.tcDesc { font-size: 16px; color: var(--muted); line-height: 1.8; font-weight: 300; }
 .tcTags { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 1rem; }
 .tcTag {
-  font-size: 10px; font-weight: 700; letter-spacing: 1px;
+  font-size: 13px; font-weight: 700; letter-spacing: 1px;
   text-transform: uppercase; padding: 4px 10px; border-radius: 40px;
   background: var(--warm); color: var(--muted);
 }
@@ -129,9 +129,9 @@
 .valCard:nth-child(2)::before { background: var(--orange); }
 .valCard:nth-child(3)::before { background: var(--red); }
 .valCard:nth-child(4)::before { background: var(--purple); }
-.valIcon { font-size: 34px; margin-bottom: 1rem; }
-.valTitle { font-size: 15px; font-weight: 700; color: var(--black); margin-bottom: .6rem; }
-.valDesc { font-size: 13px; color: var(--muted); line-height: 1.75; }
+.valIcon { font-size: 36px; margin-bottom: 1rem; }
+.valTitle { font-size: 18px; font-weight: 700; color: var(--black); margin-bottom: .6rem; }
+.valDesc { font-size: 16px; color: var(--muted); line-height: 1.75; }
 
 /* Join CTA */
 .joinCta {
@@ -144,12 +144,12 @@
   background: radial-gradient(circle, rgba(232,120,32,.08), transparent 65%);
 }
 .joinH {
-  font-family: 'Cormorant Garamond', serif; font-size: 40px;
+  font-family: 'Cormorant Garamond', serif; font-size: 42px;
   font-weight: 300; color: #fff; margin-bottom: 1rem;
 }
 .joinH em { font-style: italic; }
 .joinBody {
-  font-size: 15px; color: rgba(255,255,255,.6);
+  font-size: 18px; color: rgba(255,255,255,.6);
   max-width: 560px; margin: 0 auto 2rem; line-height: 1.9; font-weight: 300;
 }
 
@@ -163,7 +163,7 @@
   .valuesStrip { padding: 3rem 1.25rem; }
   .valuesGrid { grid-template-columns: repeat(2, 1fr); }
   .joinCta { padding: 3rem 1.25rem; }
-  .joinH { font-size: 28px; }
+  .joinH { font-size: 30px; }
 }
 @media (max-width: 480px) {
   .teamGrid { grid-template-columns: 1fr; }
